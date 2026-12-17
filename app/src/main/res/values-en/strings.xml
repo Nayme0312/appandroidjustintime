@@ -1,0 +1,1401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ===== suscripcion ===== -->
+    <!-- Subscription screen -->
+    <string name="sus_plan_premium">PREMIUM PLAN</string>
+    <string name="sus_proteccion_total">Unlock the full experience</string>
+    <string name="sus_beneficio_voz_titulo">Smart voice assistant</string>
+    <string name="sus_beneficio_voz_desc">Add medicines and reminders just by speaking.</string>
+    <string name="sus_beneficio_recordatorios_titulo">Automatic reminders</string>
+    <string name="sus_beneficio_recordatorios_desc">Alarms for your medications, appointments and important tasks.</string>
+    <string name="sus_beneficio_registro_titulo">Medication log and tracking</string>
+    <string name="sus_beneficio_registro_desc">Keep a record of every dose and check your adherence.</string>
+    <string name="sus_beneficio_exportar_titulo">Medication export</string>
+    <string name="sus_beneficio_exportar_desc">Download your history as PDF or Excel to share it.</string>
+    <string name="sus_beneficio_accesibilidad_titulo">Accessibility for older adults</string>
+    <string name="sus_beneficio_accesibilidad_desc">Large text, talking clock and simple to use.</string>
+    <string name="sus_beneficio_sugerencias_titulo">Journaling module and more</string>
+    <string name="sus_beneficio_sugerencias_desc">Notebooks, voice notes, water tracking, savings and more.</string>
+    <string name="sus_cerrar">Close plans</string>
+    <string name="sus_plan_mensual">Monthly</string>
+    <string name="sus_plan_anual">Yearly</string>
+    <string name="sus_plan_vitalicio">Lifetime</string>
+    <string name="sus_por_mes">" / month"</string>
+    <string name="sus_por_anio">" / year"</string>
+    <string name="sus_primer_mes">" first month"</string>
+    <string name="sus_mensual_despues">"From the second month on, it's just %1$s/month"</string>
+    <string name="sus_anual_despues">"From the next cycle on, it's %1$s/year"</string>
+    <string name="sus_anual_equivale">"That's only %1$s per month"</string>
+    <string name="sus_pago_unico">" one-time"</string>
+    <string name="sus_mejor_opcion">Best value for money</string>
+    <string name="sus_insignia_mensual">Cheaper than a bag of chips</string>
+    <string name="sus_mejor_opcion_ahorro">BEST VALUE · SAVE %1$d%%</string>
+    <string name="sus_vitalicio_marketing">You\'ll get all future updates for life at no extra cost.</string>
+    <!-- Monthly and Yearly: one-time payments for 30 / 365 days (no auto-renewal) -->
+    <string name="sus_por_30_dias">" / 30 days"</string>
+    <string name="sus_por_365_dias">" / 365 days"</string>
+    <string name="sus_boton_continuar">Continue with %1$s plan</string>
+    <string name="sus_alarmas_pausadas_titulo">Your alarms are paused</string>
+    <string name="sus_alarmas_pausadas_mensaje">Without the Premium Plan your medicine reminders won\'t ring. Choose a plan to turn them back on.</string>
+    <string name="sus_ver_planes">See plans</string>
+    <string name="sus_ahora_no">Not now</string>
+
+    <!-- Google Play Billing errors -->
+    <string name="sus_error_conectar">We couldn\'t connect to Google Play. Please try again.</string>
+    <string name="sus_error_no_disponible">The subscription isn\'t available right now.</string>
+    <string name="sus_error_abrir_play">We couldn\'t open Google Play. Please try again.</string>
+    <string name="sus_error_confirmar">We couldn\'t confirm the payment. Please try again.</string>
+    <string name="sus_pago_pendiente">Your payment is pending. It will activate once Google Play confirms it.</string>
+    <string name="sus_pago_cancelado">Payment canceled.</string>
+    <string name="sus_error_pago">Something went wrong with the payment. Please try again.</string>
+
+    <!-- Verification required (30 days offline) -->
+    <string name="sus_verificar_titulo">Connect to the internet to continue</string>
+    <string name="sus_verificar_mensaje">It has been %1$d days since your subscription was checked with Google Play. Connect your phone to the internet (Wi-Fi or mobile data) to keep using the premium features.</string>
+    <string name="sus_verificar_boton">Check now</string>
+    <string name="sus_verificar_alarmas">Alarms and reminders are paused. They will ring again as soon as your subscription is verified.</string>
+    <string name="sus_verificar_sin_conexion">No internet connection. Please connect and try again.</string>
+
+    <!-- General notices -->
+    <string name="sesion_error_eliminar_una">Couldn\'t delete %1$s. Please try again.</string>
+    <string name="sesion_error_eliminar_varias">Couldn\'t delete the medicines. Please try again.</string>
+    <string name="sesion_medicina_generica">medicine</string>
+
+    <!-- ===== inicio ===== -->
+    <!-- Delete medicine dialog -->
+    <string name="inicio_eliminar_titulo">Delete %1$s?</string>
+    <string name="inicio_eliminar_mensaje">You won\'t get reminders for this medicine anymore.</string>
+    <string name="inicio_eliminar">Delete</string>
+    <string name="inicio_cancelar">Cancel</string>
+
+    <!-- Main card -->
+    <string name="inicio_sin_medicinas_mayus">NO MEDICINES</string>
+    <string name="inicio_es_hora_medicina">TIME FOR YOUR MEDICINE!</string>
+    <string name="inicio_tu_proxima_medicina">NEXT REMINDER</string>
+    <string name="inicio_agrega_primera">Add your first medicine</string>
+    <string name="inicio_agrega_recordatorio">Add your next reminder</string>
+    <string name="inicio_toca_para_empezar">Tap here to start</string>
+    <string name="inicio_tomala_ahora">Take it now · %1$s</string>
+    <string name="inicio_dia_a_las">%1$s at %2$s</string>
+    <string name="inicio_frecuencia_al_dia">%1$s • %2$d a day</string>
+    <string name="inicio_es_hora">IT\'S TIME!</string>
+    <string name="inicio_para_proxima_toma">%1$s until your next dose</string>
+    <string name="inicio_para_proximo_recordatorio">%1$s until your next reminder</string>
+
+    <!-- Today's doses -->
+    <string name="inicio_journaling">JOURNALING</string>
+
+    <!-- Today's list -->
+    <string name="inicio_lista_de_hoy">TODAY\'S LIST</string>
+    <string name="inicio_no_hay_tomas_hoy">No doses scheduled today</string>
+    <string name="inicio_no_quedan_pendientes">No doses left for today</string>
+    <string name="inicio_estado_tomada">Taken</string>
+    <string name="inicio_estado_manana_siguiente">Tomorrow · next</string>
+    <string name="inicio_estado_manana">Tomorrow</string>
+    <string name="inicio_estado_siguiente">Next</string>
+    <string name="inicio_estado_pendiente">Upcoming</string>
+    <string name="inicio_estado_sin_confirmar">Not confirmed</string>
+    <string name="inicio_fila_lista_desc">%1$s, %2$s %3$s, %4$s</string>
+
+    <!-- Reminders -->
+    <string name="inicio_recordatorios">REMINDERS</string>
+    <plurals name="inicio_pendientes_hoy">
+        <item quantity="one">left today</item>
+        <item quantity="other">left today</item>
+    </plurals>
+
+    <!-- Weekly summary -->
+    <string name="inicio_resumen_semanal_titulo">WEEKLY\nSUMMARY</string>
+    <string name="inicio_resumen_sin_datos_desc">Weekly summary: no doses recorded yet</string>
+    <string name="inicio_resumen_promedio_desc">Weekly summary: average adherence %1$d percent</string>
+    <string name="inicio_adherencia">Adherence</string>
+    <string name="inicio_aun_sin_datos">No data yet</string>
+    <string name="inicio_cumplidos">Taken</string>
+    <string name="inicio_omitidos">Missed</string>
+    <string name="inicio_resumen_barras_desc">Weekly summary: %1$d doses taken and %2$d missed in 7 days</string>
+    <!-- Resumen semanal: constancia y racha (últimos 7 días, desde el historial) -->
+    <string name="inicio_constancia_titulo">CONSISTENCY</string>
+    <string name="inicio_constancia_cifra">%1$d/%2$d days</string>
+    <plurals name="inicio_racha_cifra">
+        <item quantity="one">%d day in a row</item>
+        <item quantity="other">%d days in a row</item>
+    </plurals>
+    <string name="inicio_constancia_frase_sin_datos">Mark your doses</string>
+    <string name="inicio_constancia_frase_perfecta">Flawless week!</string>
+    <string name="inicio_constancia_frase_buena">Great rhythm</string>
+    <string name="inicio_constancia_frase_media">Doing well</string>
+    <string name="inicio_constancia_frase_baja">Good day to restart</string>
+    <string name="inicio_racha_frase_cero">Start your streak today</string>
+    <string name="inicio_racha_frase">Add one more day!</string>
+    <string name="inicio_racha_frase_larga">Great consistency!</string>
+    <string name="inicio_constancia_desc">Weekly consistency: %1$d of %2$d days with every dose taken. %3$s Tap to see your streak.</string>
+    <plurals name="inicio_racha_desc">
+        <item quantity="one">Streak: %1$d day in a row with every dose taken. %2$s Tap to see your days on track.</item>
+        <item quantity="other">Streak: %1$d days in a row with every dose taken. %2$s Tap to see your days on track.</item>
+    </plurals>
+
+    <!-- Overview -->
+    <string name="inicio_estado_general">OVERVIEW</string>
+    <string name="inicio_medicinas_activas">Active medicines:</string>
+    <string name="inicio_tomas_por_semana">Doses per week:</string>
+
+    <!-- ===== hojas ===== -->
+    <!-- Hojas: comunes -->
+    <string name="hojas_entendido">Got it</string>
+    <string name="hojas_cerrar">Close</string>
+    <string name="hojas_agregar_medicina">Add medicine</string>
+    <string name="hojas_deshacer">Undo</string>
+    <string name="hojas_sin_medicinas_programadas">No medicines scheduled</string>
+    <string name="hojas_aun_no_medicinas">No medicines yet</string>
+
+    <!-- Días: al inicio de frase y a mitad de frase -->
+    <string name="hojas_dia_ayer">Yesterday</string>
+    <string name="hojas_dia_hoy">Today</string>
+    <string name="hojas_dia_manana">Tomorrow</string>
+    <string name="hojas_dia_ayer_frase">yesterday</string>
+    <string name="hojas_dia_hoy_frase">today</string>
+    <string name="hojas_dia_manana_frase">tomorrow</string>
+    <string name="hojas_dias_todos">Every day</string>
+    <string name="hojas_dias_lunes_viernes">Monday to Friday</string>
+    <string name="hojas_dias_fines_semana">Weekends</string>
+    <!-- Initials, Monday to Sunday -->
+    <string-array name="hojas_iniciales_dias">
+        <item>M</item>
+        <item>T</item>
+        <item>W</item>
+        <item>T</item>
+        <item>F</item>
+        <item>S</item>
+        <item>S</item>
+    </string-array>
+
+    <!-- Frecuencia -->
+    <plurals name="hojas_frecuencia_prueba">
+        <item quantity="one">Every minute (test)</item>
+        <item quantity="other">Every %1$d min (test)</item>
+    </plurals>
+    <plurals name="hojas_frecuencia_cada_horas">
+        <item quantity="one">Every hour</item>
+        <item quantity="other">Every %1$d h</item>
+    </plurals>
+    <plurals name="hojas_frecuencia_horas_fijas">
+        <item quantity="one">%1$d set time</item>
+        <item quantity="other">%1$d set times</item>
+    </plurals>
+
+    <!-- Tarjeta de dosis -->
+    <string name="hojas_estado_es_hora">IT\'S TIME!</string>
+    <string name="hojas_estado_proxima">NEXT DOSE</string>
+    <string name="hojas_estado_siguiente">LATER</string>
+    <string name="hojas_desc_es_hora">Time to take %1$s</string>
+    <string name="hojas_desc_proxima">Next dose: %1$s</string>
+    <string name="hojas_desc_siguiente">Later: %1$s</string>
+    <string name="hojas_dia_a_las">%1$s at %2$s</string>
+    <string name="hojas_dia_coma_a_las">%1$s, at %2$s</string>
+    <string name="hojas_editar_medicina">Edit %1$s</string>
+    <string name="hojas_eliminar_medicina">Delete %1$s</string>
+    <string name="hojas_ya_la_tome">I took it</string>
+    <string name="hojas_marcar_tomada">Mark as taken</string>
+    <string name="hojas_marcar_disponible">You can mark it %1$s</string>
+    <string name="hojas_toma_registrada">%1$s (%2$s) recorded</string>
+
+    <!-- Tarjeta de la semana -->
+    <string name="hojas_por_semana">per week</string>
+    <string name="hojas_al_dia">%1$d a day</string>
+    <string name="hojas_desde_hora">From %1$s</string>
+
+    <!-- Hoja Recordatorios -->
+    <string name="hojas_recordatorios_titulo">Today\'s reminders</string>
+    <string name="hojas_todo_al_dia_sub">All caught up</string>
+    <string name="hojas_es_hora_sub">Time for your medicine!</string>
+    <string name="hojas_vacio_recordatorios">Add your first medicine and your next dose will show up here.</string>
+    <string name="hojas_todo_al_dia_titulo">All caught up!</string>
+    <string name="hojas_sin_pendientes">You have no doses left to take.</string>
+    <string name="hojas_tomala_ahora">Take it now</string>
+    <string name="hojas_tu_proxima_toma">Your next dose</string>
+    <string name="hojas_nota_sin_mas">After this one, you have no more doses today.</string>
+    <plurals name="hojas_nota_quedan">
+        <item quantity="one">After this one, you have %1$d more dose today. The next one will show up here when it\'s time.</item>
+        <item quantity="other">After this one, you have %1$d more doses today. The next one will show up here when it\'s time.</item>
+    </plurals>
+
+    <!-- Hoja Lista -->
+    <string name="hojas_lista_titulo">Today\'s list</string>
+    <string name="hojas_lista_sub">The next dose of each medicine</string>
+    <string name="hojas_vacio_lista">Tap \"Add medicine\" to schedule your first one.</string>
+
+    <!-- Hoja Resumen -->
+    <string name="hojas_resumen_titulo">Weekly summary</string>
+    <string name="hojas_resumen_sub">Your week in numbers</string>
+    <string name="hojas_sin_datos">No data yet</string>
+    <string name="hojas_vacio_resumen">Once you schedule medicines, you\'ll see your week here.</string>
+    <plurals name="hojas_medicinas_activas_conteo">
+        <item quantity="one">active medicine</item>
+        <item quantity="other">active medicines</item>
+    </plurals>
+    <plurals name="hojas_tomas_semana">
+        <item quantity="one">dose this week</item>
+        <item quantity="other">doses this week</item>
+    </plurals>
+    <string name="hojas_medicinas_activas">Active medicines</string>
+
+    <!-- Hoja Voz -->
+
+    <!-- Barra de navegación -->
+    <string name="hojas_nav_inicio">Home</string>
+    <string name="hojas_nav_medicinas">Medicines</string>
+    <string name="hojas_nav_asistente">Assistant</string>
+    <string name="hojas_nav_ajustes">Settings</string>
+
+    <!-- Permisos de alarmas -->
+    <string name="hojas_permiso_notif_titulo">Allow notifications</string>
+    <string name="hojas_permiso_notif_texto">So we can alert you with sound and vibration when it\'s time for your medicine or a reminder.</string>
+    <string name="hojas_permiso_exactas_titulo">Turn on alarms at the exact time</string>
+    <string name="hojas_permiso_exactas_texto">This way the alert rings right on time, even when the phone is locked. On the next screen, turn on “Allow setting alarms and reminders”.</string>
+    <string name="hojas_permiso_mic_titulo">Turn off the alarm with your voice</string>
+    <string name="hojas_permiso_mic_texto">Allow the microphone so you can turn off the alarm by saying “I took it”. It only listens while the alarm is ringing.</string>
+    <string name="hojas_permiso_pantalla_titulo">Show the alarm in full screen</string>
+    <string name="hojas_permiso_pantalla_texto">This way the medicine name or reminder shows up large, even when the phone is locked.</string>
+    <string name="hojas_permiso_activar">Turn on</string>
+    <string name="hojas_permiso_ahora_no">Not now</string>
+
+    <!-- ===== ajustes ===== -->
+    <!-- ───────── Login ───────── -->
+    <string name="login_error_google">We couldn\'t sign you in with Google. Please try again.</string>
+    <string name="login_error_sin_servicios_google">This phone doesn\'t have Google services to sign in.</string>
+    <string name="login_saludo_parte1">"WELCOME "</string>
+    <string name="login_saludo_parte2">BACK!</string>
+    <string name="login_subtitulo">From today, a better version of you begins</string>
+    <string name="login_pestana_rapido">Quick Access</string>
+    <string name="login_boton_google">Sign in with Google</string>
+    <string name="login_campo_correo">Email address</string>
+    <string name="login_error_correo">Please enter a valid email</string>
+    <string name="login_pestana_correo">Email</string>
+    <string name="login_titulo_ingresar">Sign in with your email</string>
+    <string name="login_titulo_crear">Create your account with your email</string>
+    <string name="login_campo_contrasena">Password</string>
+    <string name="login_campo_confirmar_contrasena">Confirm your password</string>
+    <string name="login_ayuda_contrasena">At least 6 characters.</string>
+    <string name="login_mostrar_contrasena">Show password</string>
+    <string name="login_ocultar_contrasena">Hide password</string>
+    <string name="login_boton_iniciar_sesion">Sign in</string>
+    <string name="login_boton_crear_cuenta">Create account</string>
+    <string name="login_ir_a_crear">Don\'t have an account? Create one</string>
+    <string name="login_ir_a_ingresar">Already have an account? Sign in</string>
+    <string name="login_olvide_contrasena">Forgot your password?</string>
+    <string name="login_restablecer_escribe_correo">Type your email above and tap “Forgot your password?” again to get the link.</string>
+    <string name="login_restablecer_enviado">Done. If %1$s has an account, we sent you an email with a link to create a new password. Check your spam folder too.</string>
+    <string name="login_nota_cuenta">Your medicines and history are saved on this phone.</string>
+    <string name="login_error_contrasena_vacia">Type your password</string>
+    <string name="login_error_contrasena_corta">The password must have at least 6 characters.</string>
+    <string name="login_error_contrasena_no_coincide">The passwords don\'t match</string>
+    <string name="login_error_correo_registrado">That email already has an account. Tap “Already have an account? Sign in”.</string>
+    <string name="login_error_credenciales">Wrong email or password. Check them or tap “Forgot your password?”.</string>
+    <string name="login_error_sin_internet">No internet connection. Connect and try again.</string>
+    <string name="login_error_demasiados_intentos">Too many attempts. Wait a few minutes or reset your password.</string>
+    <string name="login_error_cuenta_deshabilitada">This account is disabled.</string>
+    <string name="login_error_sin_servicio">Email sign-in isn\'t available right now. Please sign in with Google.</string>
+    <string name="login_error_desconocido">We couldn\'t complete that. Please try again.</string>
+    <string name="login_insignia_seguro" formatted="false">100% Secure</string>
+    <string name="login_insignia_seguridad_medica">Medical Safety</string>
+    <string name="login_legal_inicio">"By continuing, you agree to our "</string>
+    <string name="login_legal_terminos">Terms of Service</string>
+    <string name="login_legal_y">" and "</string>
+    <string name="login_legal_privacidad">Privacy Policy</string>
+    <string name="login_legal_fin">.</string>
+    <string name="login_enlace_pronto">%1$s: coming soon.</string>
+    <string name="login_enlace_sin_navegador">There\'s no browser to open %1$s.</string>
+    <string name="login_enlace_error">Couldn\'t open %1$s.</string>
+
+    <!-- ───────── Settings ───────── -->
+    <string name="ajustes_volver">Back</string>
+    <string name="ajustes_titulo">Settings</string>
+    <string name="ajustes_seccion_actividad">Activity</string>
+    <string name="ajustes_historial_titulo">Dose History</string>
+    <string name="ajustes_historial_subtitulo">Doses taken and missed</string>
+    <string name="ajustes_seccion_voz">Voice assistant</string>
+    <string name="ajustes_seccion_accesibilidad">Accessibility</string>
+    <string name="ajustes_reloj_titulo">Announce the time every hour</string>
+    <string name="ajustes_reloj_subtitulo">The voice says the time on the hour. Ideal for low vision.</string>
+    <string name="ajustes_reloj_inicio">Start time</string>
+    <string name="ajustes_reloj_fin">End time</string>
+    <string name="ajustes_reloj_permiso_titulo">⚠️ Allow exact alarms</string>
+    <string name="ajustes_reloj_permiso_subtitulo">Without this permission the time may not be announced on the hour with the screen off. Tap to turn it on.</string>
+    <!-- Recordatorio nocturno (Ajustes) -->
+    <string name="ajustes_seccion_avisos">Notices</string>
+    <!-- Ajustes: tarjeta desplegable "Funciones inteligentes" -->
+    <string name="ajustes_funciones_titulo">Smart features</string>
+    <string name="ajustes_funciones_subtitulo">Voice assistant, nightly reminder and spoken time</string>
+    <string name="ajustes_desplegado">Expanded</string>
+    <string name="ajustes_plegado">Collapsed</string>
+    <string name="ajustes_nocturno_titulo">Nightly reminder</string>
+    <string name="ajustes_nocturno_subtitulo">Every night it invites you to plan tomorrow.</string>
+    <string name="ajustes_nocturno_hora">Reminder time</string>
+    <string name="ajustes_nocturno_permiso_titulo">⚠️ Notifications are off</string>
+    <string name="ajustes_nocturno_permiso_subtitulo">Without notifications the reminder will not show. Tap to turn them on.</string>
+    <string name="aviso_nocturno_canal_nombre">Nightly reminder</string>
+    <string name="aviso_nocturno_canal_descripcion">Daily notice to plan the activities for tomorrow.</string>
+    <string name="aviso_nocturno_notif_titulo">Organize your activities for tomorrow</string>
+    <string name="aviso_nocturno_notif_texto">Take a minute to schedule your to-dos and have a more productive day tomorrow.</string>
+    <string name="aviso_nocturno_pantalla_titulo">🌙 Plan your activities for tomorrow</string>
+    <string name="aviso_nocturno_boton_programar">Plan now</string>
+    <string name="ajustes_voz_titulo">Voice assistant</string>
+    <string name="ajustes_voz_subtitulo">Reads your medicine out loud and turns off the alarm if you say \"I took it\"</string>
+    <string name="ajustes_probar_voz_titulo">Test the voice</string>
+    <string name="ajustes_probar_voz_subtitulo">Hear how the reminder will sound</string>
+    <string name="ajustes_seccion_cuenta">Account</string>
+    <string name="ajustes_seccion_plan">Plan</string>
+    <string name="ajustes_seccion_apariencia">Appearance</string>
+    <string name="ajustes_acento_titulo">Accent color</string>
+    <string name="ajustes_acento_subtitulo">Changes the look of the interface</string>
+    <string name="ajustes_acento_naranja">Orange</string>
+    <string name="ajustes_acento_verde">Green</string>
+    <string name="ajustes_acento_rojo">Red</string>
+    <string name="ajustes_planes_titulo">Premium Plans</string>
+    <string name="ajustes_planes_subtitulo">Manage your subscription and benefits</string>
+    <string name="ajustes_cerrar_sesion_pregunta">Sign out?</string>
+    <string name="ajustes_cerrar_sesion_si">Yes, sign out</string>
+    <string name="ajustes_no">No</string>
+    <string name="ajustes_editar_nombre">Edit name</string>
+    <string name="ajustes_foto_elegir">Choose profile photo</string>
+    <string name="ajustes_foto_cambiar">Change profile photo</string>
+    <string name="ajustes_foto_quitar">Remove profile photo</string>
+    <string name="ajustes_foto_error">Could not save the profile photo.</string>
+    <string name="ajustes_sesion_iniciada_como">Signed in as</string>
+    <string name="ajustes_nombre_generico">Champ</string>
+    <string name="ajustes_editar_nombre_ayuda">This is how the app will greet you.</string>
+    <string name="ajustes_campo_nombre">Your name</string>
+    <string name="ajustes_campo_nombre_ejemplo">E.g.: John</string>
+    <string name="ajustes_guardar">Save</string>
+    <string name="ajustes_cancelar">Cancel</string>
+    <string name="ajustes_cerrar_sesion">Sign out</string>
+
+    <!-- ===== historial ===== -->
+    <!-- Screen -->
+    <string name="historial_titulo">Dose History</string>
+    <string name="historial_volver">Back</string>
+    <string name="historial_boton_exportar">Export</string>
+    <string name="historial_filtro_todas">All</string>
+    <string name="historial_filtro_tomadas">Taken</string>
+    <string name="historial_filtro_omitidas">Missed</string>
+    <string name="historial_estado_tomada">Taken</string>
+    <string name="historial_estado_omitida">Missed</string>
+    <string name="historial_tarjeta_fecha_eliminada">%1$s · Deleted</string>
+    <string name="historial_tarjeta_eliminada_voz">medicine deleted</string>
+    <string name="historial_vacio_sin_registros">No doses recorded yet</string>
+    <string name="historial_vacio_omitidas">No missed doses</string>
+    <string name="historial_vacio_tomadas">No doses taken</string>
+    <string name="historial_vacio_explicacion">Every dose you mark with \"I took it\" will show up here, plus the ones that go unmarked.</string>
+    <string name="historial_pagina_anterior">◀ Previous</string>
+    <string name="historial_pagina_siguiente">Next ▶</string>
+    <string name="historial_pagina_de">Page %1$d of %2$d</string>
+    <string name="historial_aviso_borrado">⚠️ Your history older than 30 days will be deleted soon. Download it if you need it.</string>
+    <string name="historial_aviso_cerrar">Close notice</string>
+    <string name="historial_aviso_exportar_ahora">Export now</string>
+
+    <!-- Export: calendar and format -->
+    <string name="historial_siguiente">Next</string>
+    <string name="historial_cancelar">Cancel</string>
+    <string name="historial_atras">Back</string>
+    <string name="historial_fechas_pregunta">Which days do you want to export?</string>
+    <string name="historial_fechas_sin_dosis">No doses on those dates</string>
+    <string name="historial_fechas_desde">From</string>
+    <string name="historial_fechas_hasta">To</string>
+    <string name="historial_fechas_elegir_desde">Starting on which day?</string>
+    <string name="historial_fechas_elegir_hasta">Ending on which day?</string>
+    <string name="historial_fechas_cambiar">Change date</string>
+    <string name="historial_aceptar">OK</string>
+    <string name="historial_dias_y_dosis">%1$s · %2$s</string>
+    <string name="historial_periodo_y_dosis">%1$s · %2$s</string>
+    <plurals name="historial_n_dias">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="historial_n_dosis">
+        <item quantity="one">%d dose</item>
+        <item quantity="other">%d doses</item>
+    </plurals>
+    <string name="historial_exportar_titulo">Export history</string>
+    <string name="historial_formato_pregunta">Which format do you want?</string>
+    <string name="historial_formato_pdf">PDF</string>
+    <string name="historial_formato_pdf_detalle">To print or show your doctor</string>
+    <string name="historial_formato_excel">Excel (.xlsx)</string>
+    <string name="historial_formato_excel_detalle">Table to open in Excel or Google Sheets</string>
+
+    <!-- Sharing the file -->
+    <string name="historial_exportar_asunto">Dose history - %1$s</string>
+    <string name="historial_exportar_sin_apps">No apps available to share the file</string>
+    <string name="historial_exportar_error">Couldn\'t create the report</string>
+
+    <!-- Reports (TXT and PDF) -->
+    <string name="historial_reporte_generado">Created: %1$s</string>
+    <string name="historial_reporte_periodo">Period: %1$s</string>
+    <string name="historial_reporte_resumen">Records: %1$d · Taken: %2$d · Missed: %3$d</string>
+    <string name="historial_reporte_vacio">No doses recorded.</string>
+    <string name="historial_pdf_titulo">Dose History</string>
+    <string name="historial_pdf_col_fecha">Date</string>
+    <string name="historial_pdf_col_hora">Time</string>
+    <string name="historial_pdf_col_medicamento">Medicine</string>
+    <string name="historial_pdf_col_estado">Status</string>
+    <string name="historial_pdf_eliminada">deleted</string>
+    <string name="historial_excel_hoja">History</string>
+    <string name="historial_pdf_pie">%1$s · Page %2$d</string>
+
+    <!-- ===== alarma ===== -->
+    <!-- AlarmaActivity: spoken phrases -->
+    <string name="alarma_voz_recordatorio">Remember to say: I took it, to turn off the alarm.</string>
+    <string name="alarma_voz_confirmacion">Dose recorded.</string>
+    <string name="alarma_voz_pospuesta">Okay, that is fine, I will check in 2 minutes if you have taken it.</string>
+    <string name="alarma_estado_pospuesta">I will remind you in 2 minutes</string>
+
+    <!-- AlarmaActivity: screen -->
+    <string name="alarma_su_medicina">Your medicine</string>
+    <string name="alarma_toma_registrada">Dose recorded</string>
+    <string name="alarma_es_hora">It\'s time to take your medicine</string>
+    <string name="alarma_boton_ya_la_tome">✔  I TOOK IT</string>
+    <string name="alarma_cerrar">Close</string>
+    <string name="alarma_estado_escuchando">Listening… say \"I took it\"</string>
+    <string name="alarma_estado_llamando">Tap here and say \"I took it\"</string>
+    <string name="alarma_estado_hablando">Listen to the message…</string>
+    <string name="alarma_estado_iniciando">Getting the microphone ready…</string>
+    <string name="alarma_estado_sin_microfono">Tap the green button once you have taken it</string>
+    <string name="alarma_estado_silenciada">Alarm silenced. Tap here to speak</string>
+    <string name="alarma_accion_hablar">Speak</string>
+
+    <!-- Notifications -->
+    <string name="alarma_canal_tomas_nombre">Time to take your medicine</string>
+    <string name="alarma_canal_tomas_descripcion">Alarm with sound and vibration at the exact time of each dose</string>
+    <string name="alarma_canal_silencio_nombre">On-screen alarm</string>
+    <string name="alarma_canal_silencio_descripcion">Silent notice while the alarm is open on screen</string>
+    <string name="alarma_notif_titulo">💊 Time for your medicine</string>
+    <!-- %1$s = medicine and dose, %2$s = time (e.g. 8:00 AM) -->
+    <string name="alarma_notif_texto_largo">%1$s\n\nIt\'s %2$s. Tap \"I TOOK IT\" once you have taken it.</string>
+    <string name="alarma_notif_accion_ya_la_tome">I TOOK IT</string>
+
+    <!-- PantallaAgregarMedicamento -->
+    <string name="med_volver">Back</string>
+    <string name="med_titulo_editar">Edit Medicine</string>
+    <string name="med_titulo_programar">Schedule Medicine</string>
+    <string name="med_etiqueta_nombre">Medicine name</string>
+    <string name="med_placeholder_nombre">E.g. Tylenol, Losartan…</string>
+    <string name="med_error_nombre">Type the name of the medicine</string>
+    <string name="med_etiqueta_dosis">Dose (amount each time)</string>
+    <string name="med_dosis_1_pastilla">1 pill</string>
+    <string name="med_dosis_2_pastillas">2 pills</string>
+    <string name="med_dosis_media_pastilla">1/2 pill</string>
+    <string name="med_dosis_1_capsula">1 capsule</string>
+    <string name="med_dosis_10_ml">10 ml</string>
+    <string name="med_dosis_personalizada">Custom…</string>
+    <string name="med_rueda_ml_titulo">Choose the milliliters</string>
+    <string name="med_desc_dosis_otra">Type another dose</string>
+    <!-- %1$s = dose (e.g. 1 pill) -->
+    <string name="med_desc_dosis">Dose: %1$s</string>
+    <string name="med_placeholder_dosis">E.g. 500 mg, 20 drops, 1 puff…</string>
+    <string name="med_etiqueta_paciente">Who is it for?</string>
+    <string name="med_paciente_adulto">Adult</string>
+    <string name="med_paciente_nino">Child / Baby</string>
+    <string name="med_etiqueta_cantidad">Amount</string>
+    <string name="med_placeholder_cantidad">E.g. 5 or 2.5</string>
+    <string name="med_unidad_gotas">Drops</string>
+    <string name="med_unidad_ml">ml</string>
+    <string name="med_unidad_cucharaditas">Teaspoons</string>
+    <string name="med_unidad_personalizada">Custom…</string>
+    <string name="med_placeholder_dosis_nino">E.g. half a tablespoon, 1 sachet…</string>
+    <string name="med_error_cantidad">Enter the amount (e.g. 5 or 2.5)</string>
+    <string name="med_vista_dosis">Will be saved as: %1$s</string>
+    <string name="med_desc_unidad">Unit: %1$s</string>
+    <string name="med_etiqueta_primera_toma">Time of the first dose</string>
+    <!-- %1$s = time (e.g. 9:00 AM) -->
+    <string name="med_desc_primera_toma">First dose at %1$s. Tap to change</string>
+    <string name="med_etiqueta_cada_cuantas">How many hours apart?</string>
+    <string name="med_menos_horas">Fewer hours</string>
+    <string name="med_mas_horas">More hours</string>
+    <string name="med_cada">Every</string>
+    <plurals name="med_horas">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="med_tomas_al_dia">
+        <item quantity="one">%d dose a day</item>
+        <item quantity="other">%d doses a day</item>
+    </plurals>
+    <!-- %1$s = day (Today, Tomorrow…), %2$s = time -->
+    <string name="med_proxima_toma">Next dose: %1$s, %2$s</string>
+    <string name="med_etiqueta_dias">Days of the week</string>
+    <string name="med_error_dias">Choose at least one day</string>
+    <string name="med_toast_cambios">Changes saved!</string>
+    <string name="med_toast_programada">Medicine scheduled!</string>
+    <string name="med_guardar_cambios">Save Changes</string>
+    <string name="med_guardar_medicamento">Save Medicine</string>
+    <string name="med_aceptar">OK</string>
+    <string name="med_cancelar">Cancel</string>
+    <string name="med_cambiar">Change</string>
+
+    <!-- ===== voz ===== -->
+    <!-- AsistenteVoz: channel and notification while the reminder is read aloud -->
+    <string name="voz_canal_nombre">Voice assistant</string>
+    <string name="voz_canal_descripcion">A short notice while your reminder is read aloud</string>
+    <string name="voz_notificacion_leyendo">Reading your reminder aloud</string>
+
+    <!-- ───────── Forced update ───────── -->
+    <string name="actualizar_titulo">Update required</string>
+    <string name="actualizar_mensaje">A newer, required version of Just in Time is available. Please update to keep using the app.</string>
+    <string name="actualizar_boton">Update now</string>
+
+    <!-- ───────── Appointment and vaccine reminders (voice) ───────── -->
+    <string name="cita_canal_nombre">Appointment reminders</string>
+    <string name="cita_canal_descripcion">Calm reminders, without an alarm tone, for doctor appointments, check-ups and vaccines.</string>
+    <string name="cita_notif_titulo">Appointment reminder</string>
+    <string name="cita_pantalla_titulo">Today\'s reminder</string>
+    <string name="cita_boton_entendido">GOT IT</string>
+    <string name="cita_voz_recuerda">Remember that today you have %1$s</string>
+    <string name="cita_motivo_generico">a doctor\'s appointment</string>
+    <string name="cita_estado_hablando">Listen to the reminder…</string>
+    <string name="cita_estado_escuchando">Listening… say “ok”, “thanks” or “got it”</string>
+    <string name="cita_pantalla_ayuda">Tap GOT IT or say “ok”, “thanks” or “got it”.</string>
+    <string name="voz_cita_guardada_titulo">Reminder saved</string>
+    <string name="voz_cita_ya_paso">That date and time have already passed. Please say another date or time.</string>
+    <string name="recordatorio_notif_titulo">Reminder</string>
+    <string name="recordatorio_voz_recuerda">Reminder: %1$s</string>
+    <!-- OVERVIEW: appointment and vaccine reminders -->
+    <string name="inicio_recordatorios_citas">Reminders:</string>
+    <string name="hojas_citas_titulo">Reminders</string>
+    <string name="hojas_citas_sin">No reminders</string>
+    <string name="hojas_citas_vacio">To add one, say for example: “add an appointment on November 26 at 8 am”.</string>
+    <plurals name="hojas_citas_conteo">
+        <item quantity="one">%d saved reminder</item>
+        <item quantity="other">%d saved reminders</item>
+    </plurals>
+    <string name="hojas_citas_editar_desc">Edit the reminder: %1$s</string>
+    <string name="hojas_citas_editar_titulo">Edit reminder</string>
+    <string name="hojas_citas_guardar_cambios">Save</string>
+    <string name="hojas_citas_editado">Reminder updated</string>
+    <string name="hojas_citas_eliminar_desc">Delete the reminder: %1$s</string>
+    <string name="hojas_citas_eliminar_titulo">Delete this reminder?</string>
+    <string name="hojas_citas_eliminar_mensaje">%1$s\n%2$s\n\nThe reminder will no longer go off.</string>
+    <!-- OVERVIEW: active medicines -->
+    <string name="hojas_med_toque_editar">Tap a medicine to edit it.</string>
+    <string name="hojas_med_proxima">Next: %1$s</string>
+    <!-- Bottom bar: manual appointment or vaccine reminder -->
+    <string name="hojas_nav_recordatorio">Reminder</string>
+    <string name="cita_manual_titulo">New reminder</string>
+    <string name="cita_manual_explicacion">For doctor appointments, check-ups or vaccines. It arrives as a calm reminder, without an alarm tone: the voice repeats it until you tap GOT IT or say “ok” or “thanks”.</string>
+    <string name="cita_manual_motivo">Reason</string>
+    <string name="cita_manual_motivo_ejemplo">E.g.: general check-up</string>
+    <string name="cita_manual_error_motivo">Write the reason for the reminder</string>
+    <string name="cita_manual_fecha">Date</string>
+    <string name="cita_manual_hora">Time</string>
+    <string name="cita_manual_guardar">Save reminder</string>
+    <string name="cita_manual_ver_guardados">See saved reminders</string>
+    <!-- Selector de hora tipo rueda -->
+    <string name="rueda_hora_am">AM</string>
+    <string name="rueda_hora_pm">PM</string>
+    <string name="rueda_hora_columna_hora">Hour</string>
+    <string name="rueda_hora_columna_minutos">Minutes</string>
+    <string name="rueda_hora_columna_periodo">AM or PM</string>
+    <!-- Tarjeta y hoja CALENDARIO -->
+    <string name="inicio_calendario">CALENDAR</string>
+    <plurals name="inicio_calendario_proximos">
+        <item quantity="one">upcoming reminder</item>
+        <item quantity="other">upcoming reminders</item>
+    </plurals>
+    <string name="hojas_calendario_titulo">Calendar</string>
+    <plurals name="hojas_calendario_proximos">
+        <item quantity="one">%d reminder from today on</item>
+        <item quantity="other">%d reminders from today on</item>
+    </plurals>
+    <string name="hojas_calendario_mes_anterior">Previous month</string>
+    <string name="hojas_calendario_mes_siguiente">Next month</string>
+    <string name="hojas_calendario_sin_dia">No reminders on this day</string>
+    <plurals name="hojas_calendario_mas">
+        <item quantity="one">%d more</item>
+        <item quantity="other">%d more</item>
+    </plurals>
+    <string name="hojas_calendario_editar">Edit</string>
+    <!-- Barra "Progreso del día" en la hoja Calendario -->
+    <string name="calendario_progreso_hoy">Today\'s progress</string>
+    <string name="calendario_progreso_dia">Day progress</string>
+    <string name="calendario_progreso_sin">Nothing scheduled this day</string>
+    <string name="calendario_progreso_desc">%1$d of %2$d completed (doses and reminders)</string>
+    <!-- Paginación de ESTADO GENERAL (medicinas y recordatorios) -->
+    <string name="lista_pagina_x_de_y">Page %1$d of %2$d</string>
+    <string name="lista_pagina_anterior">Previous page</string>
+    <string name="lista_pagina_siguiente">Next page</string>
+    <!-- Recordatorios no confirmados -->
+    <string name="recordatorio_no_confirmado">Not confirmed</string>
+    <string name="recordatorio_cumplido">Done</string>
+    <string name="recordatorio_programar_manana">Schedule for tomorrow</string>
+    <!-- Prueba gratuita de 24 h (PruebaGratis / ReglaPrueba) -->
+    <string name="prueba_pausa_mensaje">Your medicines and reminders are paused. Choose a plan to keep using them and help us improve Just in Time.</string>
+    <string name="prueba_verificando">Checking your free trial…</string>
+    <!-- Botón Asistente de la barra (por ahora solo visual) -->
+    <string name="hojas_asistente_voz">Voice assistant</string>
+    <string name="asistente_aviso_no_escuche">I didn\'t hear you well. Press and hold the microphone and try again.</string>
+    <string name="asistente_aviso_pulsacion_corta">Press and hold the microphone while you speak.</string>
+    <string name="asistente_aviso_sin_permiso">I need permission to use the microphone.</string>
+    <string name="asistente_aviso_microfono">Speech recognition isn\'t available on this phone.</string>
+    <string name="asistente_estado_listo">Press and hold to ask</string>
+    <string name="asistente_estado_escuchando">I\'m listening…</string>
+    <string name="asistente_estado_procesando">Processing…</string>
+    <string name="asistente_estado_hablando">Answering…</string>
+    <string name="asistente_ayuda_listo">Speak while you hold the microphone. Let go when you finish.</string>
+    <string name="asistente_ayuda_hablando">Tap to stop the voice. Press and hold for another question.</string>
+    <string name="asistente_cerrar">Close assistant</string>
+    <string name="asistente_detener">Stop voice</string>
+    <string name="asistente_permiso_concedido">Done. Now press and hold the microphone and speak.</string>
+    <string name="asistente_permiso_ajustes">Turn on the microphone permission in Settings to use the assistant.</string>
+    <string name="asistente_aviso_sin_conexion">No internet connection for the assistant. Add it manually.</string>
+    <string name="asistente_aviso_error">Something went wrong. Please try again.</string>
+    <string name="asistente_ayuda_confirmar">Press and hold the microphone and say “sí” or “no”, or use the buttons.</string>
+    <string name="asistente_si">Yes</string>
+    <string name="asistente_no">No</string>
+    <string name="asistente_microfono_descripcion">Assistant microphone. Press and hold to speak.</string>
+    <string name="ajustes_guardar_historial_titulo">Save history</string>
+    <string name="ajustes_guardar_historial_si">On: your doses taken and missed are saved</string>
+    <string name="ajustes_guardar_historial_no">Off: no new records are saved</string>
+    <string name="ajustes_seccion_journaling">Journaling</string>
+    <string name="ajustes_journaling_exportar">Export Journaling module</string>
+    <string name="ajustes_journaling_exportar_sub">Save all your journals, pages and photos in one file to move them to another phone</string>
+    <string name="ajustes_journaling_importar">Import Journaling module</string>
+    <string name="ajustes_journaling_importar_sub">Bring in journals from a copy exported from the app</string>
+    <string name="ajustes_journaling_pin_exportar">For your security, enter your Journaling PIN to export your journals.</string>
+    <string name="ajustes_journaling_pin_importar">For your security, enter your Journaling PIN to import journals.</string>
+    <string name="ajustes_journaling_importar_pregunta">Import this copy?</string>
+    <string name="ajustes_journaling_importar_detalle">The journals in the copy are added to the ones on this phone. If a journal is already here, it is replaced by the one in the copy. The rest are not touched.</string>
+    <string name="ajustes_journaling_importar_si">Import</string>
+    <string name="ajustes_journaling_trabajando">One moment…</string>
+    <string name="ajustes_journaling_exportado">Copy saved: %1$d journals and %2$d photos. Keep the file somewhere safe: anyone who has it can read your journals.</string>
+    <string name="ajustes_journaling_importado">Copy imported: %1$d journals and %2$d photos. They are in Journaling now.</string>
+    <string name="ajustes_journaling_no_valida">That file is not a Journaling copy or it is damaged. Nothing was changed.</string>
+    <string name="ajustes_journaling_error">It could not be completed. Nothing was changed; please try again.</string>
+    <string name="nombre_inicial_titulo">What\'s your name?</string>
+    <string name="nombre_inicial_explicacion">The voice assistant will use your name in reminders. For example: “Carlos, it\'s eight in the evening, time for your meeting.”</string>
+    <string name="nombre_inicial_ejemplo">Your name</string>
+    <string name="nombre_inicial_guardar">Save name</string>
+    <string name="nombre_inicial_ahora_no">Not now</string>
+
+    <!-- ===== Journaling (PantallaDiario) ===== -->
+    <string name="diario_titulo">Journaling</string>
+    <string name="diario_filtro_todos">All</string>
+    <string name="diario_categoria_personal">Personal</string>
+    <string name="diario_categoria_trabajo">Work</string>
+    <string name="diario_organizar">Organize journals</string>
+    <string name="diario_nuevo">New Journal</string>
+    <string name="diario_mas_crear">Create</string>
+    <string name="diario_mas_libro">Book</string>
+    <string name="diario_mas_nota">Quick note</string>
+    <string name="diario_mas_ver_notas">See notes</string>
+    <string name="diario_mas_agua">Water intake</string>
+    <string name="diario_mas_ahorros">My savings</string>
+    <string name="libro_fijo_mejor_dia">Best part of the day</string>
+    <string name="libro_fijo_descanso">Rest log</string>
+    <string name="libro_fijo_calificar">Rate my day</string>
+    <string name="libro_fijo_ansiedad">Anxiety tracker</string>
+    <string name="libro_fijo_tiburon">Shark week</string>
+    <string name="libro_fijo_lectura">Reading or shows/movies</string>
+    <string name="libro_fijo_tipo_libro">Book</string>
+    <string name="libro_fijo_tipo_serie">Series</string>
+    <string name="libro_fijo_tipo_pelicula">Movie</string>
+    <string name="libro_fijo_estado_pendiente">To do</string>
+    <string name="libro_fijo_estado_en_curso">In progress</string>
+    <string name="libro_fijo_estado_terminado">Finished</string>
+    <string name="libro_fijo_titulo_def">My tracking book</string>
+    <string name="libro_fijo_no_se_borra">Fixed book: it can\'t be deleted</string>
+    <string name="libro_fijo_subtitulo">Tracking book · %1$d pages</string>
+    <string name="libro_fijo_anterior">Previous</string>
+    <string name="libro_fijo_siguiente">Next</string>
+    <string name="libro_fijo_pagina_de">Page %1$d of %2$d</string>
+    <string name="libro_fijo_estrellas">%1$d stars</string>
+    <string name="libro_fijo_ansiedad_nada">None</string>
+    <string name="libro_fijo_ansiedad_poca">Low</string>
+    <string name="libro_fijo_ansiedad_media">Medium</string>
+    <string name="libro_fijo_ansiedad_alta">High</string>
+    <string name="libro_fijo_ansiedad_severa">Severe</string>
+    <string name="libro_fijo_tiburon_nada">None</string>
+    <string name="libro_fijo_tiburon_gotas">Spotting</string>
+    <string name="libro_fijo_tiburon_poco">Light</string>
+    <string name="libro_fijo_tiburon_regular">Regular</string>
+    <string name="libro_fijo_tiburon_mucho">Heavy</string>
+    <string name="libro_fijo_descanso_dormi">Slept</string>
+    <string name="libro_fijo_descanso_siesta">Nap</string>
+    <string name="libro_fijo_descanso_desvelo">Awake in bed</string>
+    <string name="libro_fijo_borrar_marca">Erase</string>
+    <string name="libro_fijo_mejor_dia_ayuda">Write one good thing from each day.</string>
+    <string name="libro_fijo_dia_n">Day %1$d</string>
+    <string name="libro_fijo_descanso_resumen">This month: %1$d hours marked</string>
+    <string name="libro_fijo_descanso_ayuda">Each row goes from 6 p.m. that day to 5 p.m. the next. Tap an hour to mark it; press, hold and drag to color several.</string>
+    <string name="libro_fijo_anual_resumen">%1$d: %2$d days colored</string>
+    <string name="libro_fijo_calificar_ayuda">Pick how many stars and tap the day. Press, hold and drag to color several.</string>
+    <string name="libro_fijo_ansiedad_ayuda">Pick the level and tap the day to color it. Press, hold and drag to color several.</string>
+    <string name="libro_fijo_tiburon_ayuda">Pick how much and tap the day to color it. Press, hold and drag to color several.</string>
+    <string name="libro_fijo_lectura_ayuda">Write down books, shows and movies; track your progress, their status and rate them.</string>
+    <string name="libro_fijo_todos">All</string>
+    <string name="libro_fijo_agregar_lectura">Add</string>
+    <string name="libro_fijo_lectura_vacia">Nothing here yet. Add a book, a series or a movie.</string>
+    <string name="libro_fijo_cambiar_estado">Status: %1$s. Tap to change it</string>
+    <string name="libro_fijo_capitulos">Chapter %1$d</string>
+    <string name="libro_fijo_capitulos_de">Chapter %1$d of %2$d</string>
+    <string name="libro_fijo_episodios">Episode %1$d</string>
+    <string name="libro_fijo_episodios_de">Episode %1$d of %2$d</string>
+    <string name="libro_fijo_menos_uno">One less</string>
+    <string name="libro_fijo_mas_uno">One more</string>
+    <string name="libro_fijo_editar_lectura">Edit</string>
+    <string name="libro_fijo_titulo_lectura">Title</string>
+    <string name="libro_fijo_leidos">Chapters read</string>
+    <string name="libro_fijo_vistos">Episodes watched</string>
+    <string name="libro_fijo_total">Total</string>
+    <string name="libro_fijo_quitar_lectura">Remove from the list</string>
+    <string name="libro_fijo_dia_futuro">That day hasn\'t come yet: you can fill it in on its date.</string>
+    <string name="libro_fijo_dia_bloqueado">Day %1$d, not available yet</string>
+    <string name="libro_fijo_hoy">TODAY</string>
+    <string name="libro_fijo_desliza">swipe to turn the page</string>
+    <string name="libro_fijo_portada_nota">This is your default book: you can change its cover like any journal, but the book and its pages can\'t be deleted.</string>
+    <string name="diario_agua_titulo">Water intake</string>
+    <string name="diario_agua_configurar">Goal and glass</string>
+    <string name="diario_agua_de_meta">%1$s of %2$s</string>
+    <string name="diario_agua_faltan">%1$s left to reach today\'s goal</string>
+    <string name="diario_agua_cumplida">Today\'s goal reached!</string>
+    <string name="diario_agua_vaso">I drank a glass (%1$d ml)</string>
+    <string name="diario_agua_ayuda">Tap or drag the bottle or the bar to mark how much you\'ve had. Tomorrow starts at 0.</string>
+    <string name="diario_agua_botella">Water bottle: %1$d %% of the goal</string>
+    <string name="diario_agua_barra">Liters drunk today</string>
+    <string name="diario_agua_sumar">Add %1$d ml</string>
+    <string name="diario_agua_restar">Subtract %1$d ml</string>
+    <string name="diario_agua_meta_diaria">Daily goal</string>
+    <string name="diario_agua_meta_menos">Lower the goal</string>
+    <string name="diario_agua_meta_mas">Raise the goal</string>
+    <string name="diario_agua_tamano_vaso">Glass size</string>
+    <string name="diario_agua_reiniciar">Reset today to 0</string>
+    <string name="diario_agua_listo">Done</string>
+    <string name="diario_ahorros_titulo_def">My piggy bank</string>
+    <string name="diario_ahorros_configurar">Set up piggy bank</string>
+    <string name="diario_ahorros_de_meta">%1$s of %2$s</string>
+    <string name="diario_ahorros_faltan">%1$s to go · %2$d %%</string>
+    <string name="diario_ahorros_cumplida">You filled your piggy bank!</string>
+    <string name="diario_ahorros_sin_meta">Give your piggy bank a goal to start filling it.</string>
+    <string name="diario_ahorros_ayuda">Tap a step that already has savings to paint it with the chosen color. To change your savings, type the amount and use Add or Take out.</string>
+    <string name="diario_ahorros_dibujo">Piggy bank: %1$d of %2$d steps full, %3$d %%</string>
+    <string name="diario_ahorros_color">Coloring color</string>
+    <string name="diario_ahorros_color_n">Color %1$d</string>
+    <string name="diario_ahorros_monto">Amount</string>
+    <string name="diario_ahorros_echar">Add</string>
+    <string name="diario_ahorros_sacar">Take out</string>
+    <string name="diario_ahorros_nombre">Piggy bank name</string>
+    <string name="diario_ahorros_meta">Total goal</string>
+    <string name="diario_ahorros_escalones">Steps on the scale</string>
+    <string name="diario_ahorros_escalones_menos">Fewer steps</string>
+    <string name="diario_ahorros_escalones_mas">More steps</string>
+    <string name="diario_ahorros_cada_escalon">Each step: %1$s</string>
+    <string name="diario_ahorros_vaciar">Empty piggy bank</string>
+    <string name="diario_ahorros_vaciar_seguro">Empty the piggy bank? Savings go back to 0 (the goal is kept).</string>
+    <string name="diario_notas_guardar">Save</string>
+    <string name="diario_notas_galeria">Add a photo from the gallery</string>
+    <string name="diario_notas_camara">Take a photo</string>
+    <string name="diario_notas_quitar_foto">Remove the photo</string>
+    <string name="diario_notas_foto_error">Could not add the photo.</string>
+    <string name="diario_notas_sin_camara">No camera app is available.</string>
+    <string name="diario_notas_foto_desc">Note photo</string>
+    <string name="diario_notas_titulo">Quick notes</string>
+    <string name="diario_notas_placeholder">What are you thinking?</string>
+    <string name="diario_notas_animo">Mood</string>
+    <string name="diario_notas_agregar_animo">Add a mood</string>
+    <string name="diario_notas_compartir">Share note</string>
+    <string name="diario_notas_compartir_titulo">Share note</string>
+    <string name="diario_notas_compartir_error">Could not prepare the image to share.</string>
+    <string name="diario_notas_vacio">No notes yet. Write the first one above: an idea, a moment or something you do not want to forget.</string>
+    <string name="diario_notas_opciones">Note options</string>
+    <string name="diario_notas_eliminar">Delete note</string>
+    <string name="diario_notas_eliminar_titulo">Delete this note?</string>
+    <string name="diario_notas_eliminar_mensaje">The note is erased from this phone and cannot be recovered.</string>
+    <string name="diario_notas_cambiar_nombre">Name on notes</string>
+    <string name="diario_notas_nombre_ayuda">Leave it as is to use your profile name.</string>
+    <string name="diario_notas_nombre_def">Me</string>
+    <string name="diario_vacio">No entries yet. Tap + to write your first one.</string>
+    <string name="diario_vacio_categoria">No entries in this category.</string>
+    <string name="diario_privado">Saved only on this phone.</string>
+    <string name="diario_descartar_titulo">Leave without saving?</string>
+    <string name="diario_descartar_mensaje">The changes you wrote will be lost.</string>
+    <string name="diario_descartar">Leave</string>
+    <string name="diario_seguir">Keep writing</string>
+    <string name="diario_error_guardar">Couldn\'t save. Try again.</string>
+    <string name="diario_error_leer">Couldn\'t open your journal. Your entries were not deleted.</string>
+    <string name="diario_reintentar">Try again</string>
+    <string name="diario_categoria_nueva">New category</string>
+    <string name="diario_categoria_repetida">That category already exists</string>
+    <string name="diario_categoria_nota">When you delete a category, its entries move to %1$s.</string>
+    <string name="diario_eliminar_categoria">Delete category %1$s</string>
+    <string name="diario_categoria_oculta">Hidden: its journals are not shown in Journaling</string>
+    <string name="diario_ocultar_categoria_desc">Hide the journals in %1$s</string>
+    <string name="diario_mostrar_categoria_desc">Show the journals in %1$s</string>
+    <string name="diario_renombrar_categoria">Rename category</string>
+    <string name="diario_renombrar_categoria_desc">Rename %1$s</string>
+    <string name="diario_renombrar_categoria_campo">Name</string>
+    <string name="diario_renombrar_categoria_ayuda">Journals in this category stay in it.</string>
+    <string name="diario_renombrar_categoria_restaurar">Use the original name</string>
+    <string name="diario_guardar_nombre">Save</string>
+    <string name="diario_cancelar_nombre">Cancel</string>
+    <string name="diario_agregar">Add</string>
+    <string name="diario_listo">Done</string>
+    <string name="diario_marcar_favorita">Mark as favorite</string>
+    <string name="diario_quitar_favorita">Remove from favorites</string>
+    <string name="diario_opciones">Entry options</string>
+
+    <!-- PIN de Journaling -->
+    <string name="diario_pin_crea">Create your PIN</string>
+    <string name="diario_pin_crea_detalle">4 digits to protect your journal. Remember it: if you forget it, it can\'t be recovered.</string>
+    <string name="diario_pin_confirma">Repeat your PIN</string>
+    <string name="diario_pin_ingresa">Enter your PIN</string>
+    <string name="diario_pin_actual">Enter your current PIN</string>
+    <string name="diario_pin_nuevo">Create your new PIN</string>
+    <string name="diario_pin_desactivar_detalle">Journaling will open without a PIN. Your entries won\'t be deleted.</string>
+    <string name="diario_pin_no_coincide">The PINs don\'t match. Create it again.</string>
+    <string name="diario_pin_incorrecto">Incorrect PIN</string>
+    <string name="diario_pin_espera">Too many attempts. Wait %1$s.</string>
+    <string name="diario_pin_error">Something went wrong with the PIN. Try again.</string>
+    <string name="diario_pin_progreso">%1$d of %2$d digits entered</string>
+    <string name="diario_pin_borrar">Delete digit</string>
+    <string name="diario_pin_opciones">PIN options</string>
+    <string name="diario_pin_activar">Turn on PIN</string>
+    <string name="diario_pin_cambiar">Change PIN</string>
+    <string name="diario_pin_desactivar">Turn off PIN</string>
+
+    <!-- Estado de ánimo de Journaling -->
+    <string name="diario_animo_genial">Great</string>
+    <string name="diario_animo_tranquilo">Calm</string>
+    <string name="diario_animo_cansado">Tired</string>
+    <string name="diario_animo_estresado">Stressed</string>
+    <string name="diario_animo_triste">Sad</string>
+    <string name="diario_animo_enamorado">In love</string>
+    <string name="diario_animo_motivado">Motivated</string>
+    <string name="diario_animo_agradecido">Grateful</string>
+    <string name="diario_animo_reflexivo">Thoughtful</string>
+    <string name="diario_animo_enojado">Angry</string>
+    <string name="diario_animo_neutral">Neutral</string>
+    <string name="diario_organizar_filtrar_animo">Show only journals with this mood</string>
+    <string name="diario_organizar_cambiar_animo">Change a journal\'s mood</string>
+    <string name="diario_animo_mascota_feliz">Happy</string>
+    <string name="diario_animo_mascota_enamorada">In love</string>
+    <string name="diario_animo_mascota_triste">Sad</string>
+    <string name="diario_animo_mascota_enojado">Angry</string>
+    <string name="diario_animo_mascota_neutral">Neutral</string>
+    <string name="diario_animo_grupo_clasicos">Classic</string>
+    <string name="diario_animo_grupo_mascota">Mascot</string>
+    <string name="diario_animo_grupo_panda">Panda</string>
+    <string name="diario_animo_grupo_zorro">Fox</string>
+    <string name="diario_animo_grupo_koala">Koala</string>
+    <!-- Emociones base: las comparten Panda, Zorro y Koala. -->
+    <string name="diario_animo_base_feliz">Happy</string>
+    <string name="diario_animo_base_enamorado">In love</string>
+    <string name="diario_animo_base_triste">Sad</string>
+    <string name="diario_animo_base_enojado">Angry</string>
+    <string name="diario_animo_base_neutral">Neutral</string>
+    <string name="diario_organizar_tipo_animo">Mood theme</string>
+    <string name="diario_organizar_tipo_animo_ayuda">Pick a theme: only its emotions will appear below the categories, when creating a book and when changing a journal\'s mood.</string>
+    <string name="diario_cabecera_categorias">Categories</string>
+    <string name="diario_organizar_corto">Organize</string>
+    <string name="diario_organizar_tab_categorias">Categories</string>
+    <string name="diario_organizar_tab_animo">Moods</string>
+    <string name="diario_organizar_animo_ayuda">Tap a journal to change its mood. It is saved right away.</string>
+    <string name="diario_cambiar_animo">Change mood</string>
+    <string name="diario_sin_animo">No mood</string>
+    <string name="diario_quitar_animo">Remove mood</string>
+    <string name="diario_animo_desc">Mood: %1$s</string>
+    <string name="diario_vacio_animo">No entries with this mood.</string>
+    <!-- Journaling: crear nuevo diario (portada personalizada) -->
+    <string name="diario_crear_titulo">Create new journal</string>
+    <string name="diario_personalizar_portada">Customize cover</string>
+    <string name="diario_crear_nombre">Cover name</string>
+    <string name="diario_crear_nombre_ejemplo">My journal</string>
+    <string name="diario_crear_nombre_falta">Tap the cover and write a name to create your journal.</string>
+    <string name="diario_crear_animo">What feeling is this journal born with? (optional)</string>
+    <string name="diario_crear_estilo">Cover design</string>
+    <string name="diario_crear_carpeta">Category</string>
+    <string name="diario_crear_vista_previa">Cover preview: %1$s</string>
+    <string name="diario_color_n">Color %1$d of %2$d</string>
+    <string name="diario_crear_boton">Create journal</string>
+    <string name="diario_guardar_portada">Save cover</string>
+    <string name="diario_creado">Journal created</string>
+    <string name="diario_portada_guardada">Cover saved</string>
+    <string name="diario_estilo_clasico">Classic with clasp</string>
+    <string name="diario_estilo_minimalista">Minimalist</string>
+    <string name="diario_estilo_espiral">Spiral</string>
+    <string name="diario_estilo_editorial">Editorial</string>
+    <string name="diario_estilo_cuero">Leather</string>
+    <string name="diario_estilo_tapa_dura">Classic hardcover</string>
+    <string name="diario_estilo_tela">Linen cloth</string>
+    <string name="diario_fuente_predeterminada">Default</string>
+    <string name="diario_fuente_negrita">Bold</string>
+    <string name="diario_fuente_cursiva">Italic</string>
+    <string name="diario_fuente_serif">Serif</string>
+    <string name="diario_fuente_mono">Monospace</string>
+    <string name="diario_fuente_manuscrita">Handwritten</string>
+    <string name="diario_crear_escribir_nombre">Write the name</string>
+    <string name="diario_crear_ayuda_portada">Tap the cover to write the name. Drag to move the title; use two fingers to rotate or resize it.</string>
+    <string name="diario_crear_ayuda_escribiendo">Type the name on the cover (Enter starts a new line) and tap Done.</string>
+    <string name="diario_boton_color">Color</string>
+    <string name="diario_boton_letra">Font</string>
+    <string name="diario_restablecer_titulo">Reset title</string>
+    <string name="diario_accion_agrandar">Enlarge title</string>
+    <string name="diario_accion_achicar">Shrink title</string>
+    <string name="diario_accion_girar_izquierda">Rotate title left</string>
+    <string name="diario_accion_girar_derecha">Rotate title right</string>
+    <!-- Journaling: el diario por dentro (hojas) -->
+    <string name="diario_eliminar_diario">Delete journal</string>
+    <string name="diario_eliminar_diario_titulo">Delete this journal?</string>
+    <string name="diario_eliminar_diario_mensaje">Its cover, pages and images will be deleted. This can\'t be undone.</string>
+    <string name="diario_hoja_escribe">Write here…</string>
+    <string name="diario_hoja_n">Page %1$d of %2$d</string>
+    <string name="diario_hoja_anterior">Previous page</string>
+    <string name="diario_hoja_siguiente">Next page</string>
+    <string name="diario_agregar_hoja">Add page</string>
+    <string name="diario_opciones_hoja">Page options</string>
+    <string name="diario_eliminar_hoja">Delete page</string>
+    <string name="diario_eliminar_hoja_titulo">Delete this page?</string>
+    <string name="diario_eliminar_hoja_mensaje">Its text and images will be deleted.</string>
+    <string name="diario_limite_hojas">This journal has reached the maximum number of pages.</string>
+    <string name="diario_hojas_error">Couldn\'t save. It will try again as you keep writing.</string>
+    <string name="diario_galeria">Gallery</string>
+    <string name="diario_plantillas">Templates</string>
+    <string name="diario_entendido">Got it</string>
+    <string name="diario_imagen_error">Couldn\'t add the image.</string>
+    <string name="diario_imagen_limite">This page already has %1$d images.</string>
+    <string name="diario_imagen_no_disponible">Image not available</string>
+    <string name="diario_hoja_toca">Tap anywhere on the page to write there.</string>
+    <string name="diario_seleccionar">Select</string>
+    <string name="diario_imagen_desc_libre">Image on the page</string>
+    <string name="diario_mover">Move</string>
+    <string name="diario_cambiar_tamano">Resize</string>
+    <string name="diario_desplegado">expanded</string>
+    <string name="diario_plegado">collapsed</string>
+    <string name="diario_deshacer">Undo</string>
+    <string name="diario_rehacer">Redo</string>
+    <string name="diario_ed_editar">edit</string>
+    <string name="diario_ed_fuente">Font</string>
+    <string name="diario_ed_tamano">Text size</string>
+    <string name="diario_ed_color">Text color</string>
+    <string name="diario_ed_negrita">Bold</string>
+    <string name="diario_ed_cursiva">Italic</string>
+    <string name="diario_ed_subrayado">Underline</string>
+    <string name="diario_ed_tachado">Strikethrough</string>
+    <string name="diario_ed_resaltado">Highlight</string>
+    <string name="diario_ed_alinear_izquierda">Aligned left</string>
+    <string name="diario_ed_alinear_centro">Centered</string>
+    <string name="diario_ed_alinear_derecha">Aligned right</string>
+    <string name="diario_ed_vinetas">Bulleted list</string>
+    <string name="diario_ed_eliminar">delete</string>
+    <string name="diario_ed_eliminado">Item deleted</string>
+    <string name="diario_ed_duplicar">Duplicate</string>
+    <string name="diario_ed_copiar">Copy</string>
+    <string name="diario_ed_copiado">Copied</string>
+    <string name="diario_ed_pegar">Paste</string>
+    <string name="diario_ed_recortar">Cut</string>
+    <string name="diario_ed_recortado">Cut: use Paste to place it somewhere else</string>
+    <string name="diario_ed_error_copia">Couldn\'t copy</string>
+    <string name="diario_ed_horario">Date &amp; time</string>
+    <string name="diario_ed_enlace">Link</string>
+    <string name="diario_ed_enlace_titulo">Link</string>
+    <string name="diario_ed_enlace_texto">Text</string>
+    <string name="diario_ed_enlace_url">Address (URL)</string>
+    <string name="diario_ed_enlace_nota">Leave it empty to remove the link</string>
+    <string name="diario_ed_enlace_invalido">That address isn\'t valid</string>
+    <string name="diario_ed_enlace_abrir">Open</string>
+    <string name="diario_ed_enlace_no_abre">No app can open this link</string>
+    <string name="diario_ed_mover">Move</string>
+    <string name="diario_ed_mover_ayuda">To move it, drag it with your finger.</string>
+    <string name="diario_ed_traer_frente">Bring to front</string>
+    <string name="diario_ed_enviar_atras">Send to back</string>
+    <string name="diario_ed_opacidad">opacity</string>
+    <string name="diario_ed_bloquear">Lock</string>
+    <string name="diario_ed_desbloquear">Unlock</string>
+    <string name="diario_ed_bloqueado">Locked</string>
+    <string name="diario_ed_guardar">Save</string>
+    <string name="diario_ed_guardar_ahora">Save document</string>
+    <string name="diario_ed_guardado">Saved on this phone</string>
+    <string name="diario_ed_guardar_plantilla">Save as template</string>
+    <string name="diario_ed_plantilla_nota">This page\'s design is saved: texts, shapes, drawings, templates and background (not photos).</string>
+    <string name="diario_ed_plantilla_nombre">Template name</string>
+    <string name="diario_ed_plantilla_guardada">Template saved</string>
+    <string name="diario_ed_ia">Ask AI</string>
+    <string name="diario_ed_cerrar">Close editing</string>
+    <string name="diario_ed_elegir_fuente">Choose font</string>
+    <string name="diario_ed_panel_color">color</string>
+    <string name="diario_ed_personalizado">custom</string>
+    <string name="diario_ed_predeterminado">Default</string>
+    <string name="diario_ed_paletas">Color palettes</string>
+    <string name="diario_ed_brillo">Brightness</string>
+    <string name="diario_ed_guardar_color">Save this color</string>
+    <string name="diario_ed_rueda_color">Color wheel</string>
+    <string name="diario_ed_editar_paleta">Edit the %1$s palette</string>
+    <string name="diario_ed_editar_paleta_ayuda">Tap a palette color to replace it with your custom color.</string>
+    <string name="diario_ia_escribir">Write</string>
+    <string name="diario_ia_reescribir">Rewrite</string>
+    <string name="diario_ia_resumir">Summarize</string>
+    <string name="diario_ia_corregir">Correct</string>
+    <string name="diario_ia_pedido">What would you like it to do?</string>
+    <string name="diario_ia_no_disponible">AI isn\'t available in the journal yet: it\'s coming in a future version. Your text isn\'t sent anywhere.</string>
+    <string name="diario_ia_insertar">Insert</string>
+    <string name="diario_plantillas_ayuda">Tap one to put it on this page; use its menu to add it on a new page, rename it or delete it.</string>
+    <string name="diario_plantilla_eliminar">Delete the %1$s template</string>
+    <string name="diario_dibujar">Draw</string>
+    <string name="diario_formas">Shapes</string>
+    <string name="diario_dibujo_lienzo">Page in drawing mode: draw with your finger</string>
+    <string name="diario_dibujo_grosor">Thickness %1$d</string>
+    <string name="diario_dibujo_paleta">More colors</string>
+    <string name="diario_dibujo_lapiz">Pencil</string>
+    <string name="diario_dibujo_fino">Fine</string>
+    <string name="diario_dibujo_pluma">Pen</string>
+    <string name="diario_dibujo_marcador">Marker</string>
+    <string name="diario_dibujo_borrador">Eraser</string>
+    <string name="diario_dibujo_alejar">Zoom out</string>
+    <string name="diario_forma_desc">Shape: %1$s</string>
+    <string name="diario_forma_rectangulo">Rectangle</string>
+    <string name="diario_forma_circulo">Circle</string>
+    <string name="diario_forma_triangulo">Triangle</string>
+    <string name="diario_forma_linea">Line</string>
+    <string name="diario_forma_flecha">Arrow</string>
+    <string name="diario_ed_forma">Shape, fill and stroke</string>
+    <string name="diario_forma_estrella">Star</string>
+    <string name="diario_forma_rombo">Diamond</string>
+    <string name="diario_forma_burbuja">Speech bubble</string>
+    <string name="diario_forma_globo">Balloon</string>
+    <string name="diario_formas_ayuda_insertar">Tap a shape to add it to the page. Stretch it from its corner to make squares or ovals.</string>
+    <string name="diario_formas_ayuda_cambiar">Changes apply to the selected shape.</string>
+    <string name="diario_formas_relleno">Fill</string>
+    <string name="diario_formas_sin_relleno">No fill</string>
+    <string name="diario_formas_sin_interior">Lines and arrows have no fill.</string>
+    <string name="diario_formas_paleta_relleno">More fill colors</string>
+    <string name="diario_formas_trazo">Stroke</string>
+    <string name="diario_formas_grosor">Thickness: %1$s dp</string>
+    <string name="diario_formas_paleta_trazo">More stroke colors</string>
+    <string name="diario_pl_ayuda">Applies to the current page. Your photos, drawings and shapes stay.</string>
+    <string name="diario_pl_cat_rutina">Routine &amp; habits</string>
+    <string name="diario_pl_cat_notas">Notes &amp; lists</string>
+    <string name="diario_pl_cat_reflexion">Reflection</string>
+    <string name="diario_pl_cat_otras">Other</string>
+    <string name="diario_pl_cat_mias">My templates</string>
+    <string name="diario_pl_rutina">Daily routine</string>
+    <string name="diario_pl_notas">Lined notes</string>
+    <string name="diario_pl_planificador">4-block planner</string>
+    <string name="diario_pl_reflexion">Reflection &amp; gratitude</string>
+    <string name="diario_pl_punteada">Dotted page</string>
+    <string name="diario_pl_blanco">Blank page</string>
+    <string name="diario_pl_rutina_titulo">Daily routine</string>
+    <string name="diario_pl_fecha">Date</string>
+    <string name="diario_pl_animo">How do I feel today?</string>
+    <string name="diario_pl_tareas">To-do list</string>
+    <string name="diario_pl_manana">Morning routine</string>
+    <string name="diario_pl_agradezco">I\'m grateful for…</string>
+    <string name="diario_pl_notas_titulo">Notes</string>
+    <string name="diario_pl_planificador_titulo">Planner</string>
+    <string name="diario_pl_reflexion_titulo">Reflection &amp; gratitude</string>
+    <string name="diario_pl_aprendi">Today I learned…</string>
+    <string name="diario_pl_quiero">Tomorrow I want to…</string>
+    <string name="diario_pl_casilla">Check or uncheck</string>
+    <string name="diario_pl_marcada">Checked</string>
+    <string name="diario_pl_sin_marcar">Not checked</string>
+    <string name="diario_pl_poema">Poem / Rhyme</string>
+    <string name="diario_pl_carta">Letter / Free journal</string>
+    <string name="diario_pl_cat_escritura">Writing</string>
+    <string name="diario_pl_ajustar">Adjust template</string>
+    <string name="diario_pl_ajustar_ayuda">Drag to move it; the corner changes its size</string>
+    <string name="diario_pl_quitar">Remove template</string>
+    <string name="diario_pl_quitada">Template removed</string>
+    <string name="diario_pl_listo">Done</string>
+    <string name="diario_pl_limite">This page already has %d templates</string>
+    <string name="diario_fondos">Backgrounds</string>
+    <string name="diario_maquina_lampara">Lamp</string>
+    <string name="diario_maquina_silenciar">Mute keys</string>
+    <string name="diario_maquina_activar_sonido">Turn on key sound</string>
+    <string name="diario_maquina_amplitud">Light width</string>
+    <string name="diario_maquina_intensidad">Light intensity</string>
+    <string name="diario_fondo_pergamino">Parchment with filigree</string>
+    <string name="diario_fondo_ornamental">Classic ornamental frame</string>
+    <string name="diario_fondo_kraft">Natural kraft paper</string>
+    <string name="diario_fondo_atardecer">Coral sunset</string>
+    <string name="diario_fondo_noche">Starry night</string>
+    <string name="diario_fondo_botanico">Soft botanical</string>
+    <string name="diario_fondo_sepia">Vintage sepia</string>
+    <string name="diario_fondo_blanco">Classic white</string>
+    <string name="diario_fondo_galeria">From gallery</string>
+    <string name="diario_fondo_opacidad">Background opacity</string>
+    <string name="diario_fondo_porcentaje">%d%%</string>
+    <string name="diario_fondo_opacidad_ayuda">Choose a background to adjust its opacity.</string>
+    <!-- Journaling: fondos nuevos y "Mis plantillas" (guardar hoja, renombrar). -->
+    <string name="diario_fondo_luna_sol">Moon and Sun (torn paper)</string>
+    <string name="diario_fondo_lluvia">Soft rain</string>
+    <string name="diario_fondo_cafe">Coffee and notebook</string>
+    <string name="diario_fondo_aurora">Pastel sky / Aurora</string>
+    <string name="diario_fondo_oscuro_filo">Dark minimal with edge</string>
+    <string name="diario_arm_guardar_hoja">Save page as template</string>
+    <string name="diario_pl_mias_vacio">Save this page\'s design to use it later.</string>
+    <string name="diario_pl_opciones">Options for %1$s</string>
+    <string name="diario_pl_hoja_nueva">Use on a new page</string>
+    <string name="diario_pl_renombrar">Rename</string>
+    <string name="diario_pl_renombrar_titulo">Rename template</string>
+    <string name="diario_pl_eliminar">Delete</string>
+    <string name="diario_pl_eliminar_mensaje">Pages where you already used it don\'t change. This can\'t be undone.</string>
+    <!-- Journaling: cuaderno con anillos, orientación y bloques de plantillas. -->
+    <string name="diario_pl_cat_cuaderno">Ring-bound notebook</string>
+    <string name="diario_pl_mi_dia">My day</string>
+    <string name="diario_pl_listas">Pastel lists</string>
+    <string name="diario_pl_bienestar">Wellbeing</string>
+    <string name="diario_pl_rutina_horizontal">Daily routine</string>
+    <string name="diario_pl_semana">My week</string>
+    <string name="diario_pl_metas_habitos">Goals and habits</string>
+    <string name="diario_pl_mi_dia_titulo">My day</string>
+    <string name="diario_pl_listas_titulo">My lists</string>
+    <string name="diario_pl_bienestar_titulo">My wellbeing</string>
+    <string name="diario_pl_semana_titulo">My week</string>
+    <string name="diario_pl_metas_titulo">Goals and habits</string>
+    <string name="diario_pl_mi_animo">My mood</string>
+    <string name="diario_pl_productividad">Productivity</string>
+    <string name="diario_pl_sueno">Hours of sleep</string>
+    <string name="diario_pl_metas">Goals</string>
+    <string name="diario_pl_afirmaciones">Affirmations</string>
+    <string name="diario_pl_pendientes">To do</string>
+    <string name="diario_pl_metas_mes">Goals for the month</string>
+    <string name="diario_pl_prioridades">Priorities</string>
+    <string name="diario_pl_recompensa">My reward</string>
+    <string name="diario_pl_cuide">I took care of myself</string>
+    <string name="diario_pl_pensamientos">Thoughts</string>
+    <string name="diario_pl_dia_1">Monday</string>
+    <string name="diario_pl_dia_2">Tuesday</string>
+    <string name="diario_pl_dia_3">Wednesday</string>
+    <string name="diario_pl_dia_4">Thursday</string>
+    <string name="diario_pl_dia_5">Friday</string>
+    <string name="diario_pl_dia_6">Saturday</string>
+    <string name="diario_pl_dia_7">Sunday</string>
+    <string name="diario_pl_estrellas">%1$d of 5 stars</string>
+    <string name="diario_pl_vertical">Portrait 9:16</string>
+    <string name="diario_pl_horizontal">Landscape</string>
+    <string name="diario_pl_orientacion_nueva">This page has the other orientation: the template will go on a new page and this one won\'t change.</string>
+    <string name="diario_pl_bloque_ayuda">Drag the block to move it; the ✕ removes it</string>
+    <string name="diario_pl_quitar_bloque">Remove block</string>
+    <string name="diario_pl_bloque_quitado">Block removed</string>
+    <string name="diario_pl_toda">Whole template</string>
+    <string name="diario_pl_mover_bloque">Template block: drag it to move it</string>
+    <!-- Journaling: encabezado plegable (celular girado) y barra de herramientas ocultable. -->
+    <string name="diario_ocultar_encabezado">Hide header</string>
+    <string name="diario_mostrar_encabezado">Show header</string>
+    <string name="diario_ocultar_herramientas">Hide tools</string>
+    <string name="diario_mostrar_herramientas">Show tools</string>
+    <string name="diario_ocultar_edicion">Hide editing bar</string>
+    <string name="diario_mostrar_edicion">Show editing bar</string>
+    <!-- Journaling: plantillas de metas del año. -->
+    <string name="diario_pl_cat_metas_anio">Goals for the year</string>
+    <string name="diario_pl_escalera">Goal staircase</string>
+    <string name="diario_pl_sendero">Milestone path</string>
+    <string name="diario_pl_areas">Goals by area</string>
+    <string name="diario_pl_lista_metas">Checklist of goals</string>
+    <string name="diario_pl_escalera_titulo">Goals for the year</string>
+    <string name="diario_pl_sendero_titulo">My path this year</string>
+    <string name="diario_pl_areas_titulo">Goals by area</string>
+    <string name="diario_pl_lista_metas_titulo">My goals this year</string>
+    <string name="diario_pl_gran_meta">My big goal</string>
+    <string name="diario_pl_area_salud">Health and body</string>
+    <string name="diario_pl_area_dinero">Money</string>
+    <string name="diario_pl_area_estudio">Study and work</string>
+    <string name="diario_pl_area_relaciones">Relationships</string>
+    <string name="diario_pl_area_crecimiento">Personal growth</string>
+    <string name="diario_pl_area_viajes">Travel and fun</string>
+    <!-- Journaling: stickers dibujados en código y emojis convertidos en sticker. -->
+    <string name="diario_stickers">Stickers</string>
+    <string name="diario_ideas">Ideas</string>
+    <string name="diario_ideas_titulo">Writing ideas</string>
+    <string name="diario_ideas_otra">Another idea</string>
+    <string name="diario_ideas_usar">Use phrase</string>
+    <string name="diario_ideas_para_feliz">For a happy day</string>
+    <string name="diario_ideas_para_enamorado">For a heart in love</string>
+    <string name="diario_ideas_para_triste">For a sad day, with care</string>
+    <string name="diario_ideas_para_enojado">To let the anger out</string>
+    <string name="diario_ideas_para_neutral">For a calm day</string>
+    <string name="diario_ideas_para_general">Questions to get started</string>
+    <string-array name="diario_ideas_feliz">
+        <item>Today I felt happy because…</item>
+        <item>The best thing that happened today was…</item>
+        <item>I want to remember this moment because…</item>
+        <item>Someone who made me smile today was…</item>
+        <item>A small thing I enjoyed today:</item>
+        <item>Today I am grateful for…</item>
+    </string-array>
+    <string-array name="diario_ideas_enamorado">
+        <item>What I love most about that person is…</item>
+        <item>I thought of you today when…</item>
+        <item>A moment together I never want to forget:</item>
+        <item>What I feel when we are close is…</item>
+        <item>If I could tell you one thing today, it would be…</item>
+        <item>I fall in love when…</item>
+    </string-array>
+    <string-array name="diario_ideas_triste">
+        <item>Today I feel this way because…</item>
+        <item>What weighs on me most right now is…</item>
+        <item>Something that would help me feel a little better:</item>
+        <item>I wish someone would tell me…</item>
+        <item>One thing that did go well today:</item>
+        <item>Tomorrow I want to try…</item>
+    </string-array>
+    <string-array name="diario_ideas_enojado">
+        <item>What made me angry was…</item>
+        <item>What really bothers me is…</item>
+        <item>If I could say it without a filter, I would say…</item>
+        <item>What I need right now to calm down is…</item>
+        <item>Next time I want to respond…</item>
+        <item>When this passes, I want to remember that…</item>
+    </string-array>
+    <string-array name="diario_ideas_neutral">
+        <item>Today was a … day</item>
+        <item>Three things I did today:</item>
+        <item>Something I noticed today that I did not expect:</item>
+        <item>Right now I am thinking about…</item>
+        <item>Something I want to do this week:</item>
+        <item>A question I keep asking myself lately:</item>
+    </string-array>
+    <string-array name="diario_ideas_general">
+        <item>What is on my mind right now?</item>
+        <item>Today I learned that…</item>
+        <item>Something I want to tell my future self:</item>
+        <item>Three things I am grateful for:</item>
+        <item>What gave me energy today, and what drained it?</item>
+        <item>One small goal for tomorrow:</item>
+        <item>A memory that came back today:</item>
+        <item>If today were a song, it would be…</item>
+    </string-array>
+    <string name="diario_st_ayuda">Tap one to put it on the page. Drag to move it, pinch to resize it and turn it with two fingers or its handle.</string>
+    <string name="diario_st_animales">Animals</string>
+    <string name="diario_st_rosas">Roses</string>
+    <string name="diario_st_figuras">Shapes</string>
+    <string name="diario_st_desc">Sticker: %1$s</string>
+    <string name="diario_st_girar">Rotate</string>
+    <string name="diario_ed_emoji_sticker">Emoji to sticker</string>
+    <string name="diario_ed_sin_emoji">This text has no emojis</string>
+    <string name="diario_ed_emoji_listo">Emoji turned into a sticker: move, resize or rotate it</string>
+    <string name="diario_st_gato">Cat</string>
+    <string name="diario_st_perro">Dog</string>
+    <string name="diario_st_conejo">Bunny</string>
+    <string name="diario_st_oso">Bear</string>
+    <string name="diario_st_panda">Panda</string>
+    <string name="diario_st_pollito">Chick</string>
+    <string name="diario_st_mariquita">Ladybug</string>
+    <string name="diario_st_mariposa">Butterfly</string>
+    <string name="diario_st_rosa_roja">Red rose</string>
+    <string name="diario_st_rosa_rosada">Pink rose</string>
+    <string name="diario_st_ramo">Bouquet of roses</string>
+    <string name="diario_st_tulipan">Tulip</string>
+    <string name="diario_st_margarita">Daisy</string>
+    <string name="diario_st_girasol">Sunflower</string>
+    <string name="diario_st_corazon">Heart</string>
+    <string name="diario_st_estrella">Star</string>
+    <string name="diario_st_nube">Cloud</string>
+    <string name="diario_st_arcoiris">Rainbow</string>
+    <string name="diario_st_luna">Moon</string>
+    <string name="diario_st_sol">Sun</string>
+    <string name="diario_st_destello">Sparkle</string>
+    <string name="diario_st_rayo">Lightning</string>
+    <!-- Journaling: herramienta "Cuadro de texto" de la barra de edición. -->
+    <string name="diario_ed_cuadro_texto">Text box</string>
+    <string name="diario_ed_cuadro_texto_ayuda">Tap the page where you want the text box</string>
+    <!-- Journaling: sonido de papel al pasar hoja (menú ⋮ del libro). -->
+    <string name="diario_sonido_hoja">Page-turn sound</string>
+    <!-- Journaling: plantillas de Viajes y tarjeta de música. -->
+    <string name="diario_pl_cat_viajes">Travel</string>
+    <string name="diario_pl_v_destinos">Dream destinations</string>
+    <string name="diario_pl_v_itinerario">Travel itinerary</string>
+    <string name="diario_pl_v_bitacora">Route log</string>
+    <string name="diario_pl_v_maleta">Packing list</string>
+    <string name="diario_pl_v_gastos">Trip expenses</string>
+    <string name="diario_pl_v_postal">Keepsake postcard</string>
+    <string name="diario_pl_v_destinos_titulo">Dream destinations</string>
+    <string name="diario_pl_v_quiero">Things to do there</string>
+    <string name="diario_pl_v_itinerario_titulo">Itinerary</string>
+    <string name="diario_pl_v_destino">Destination:</string>
+    <string name="diario_pl_v_dia_1">Day 1</string>
+    <string name="diario_pl_v_dia_2">Day 2</string>
+    <string name="diario_pl_v_dia_3">Day 3</string>
+    <string name="diario_pl_v_manana">Morning</string>
+    <string name="diario_pl_v_tarde">Afternoon</string>
+    <string name="diario_pl_v_noche">Night</string>
+    <string name="diario_pl_v_traslados">Transfers</string>
+    <string name="diario_pl_v_alojamiento">Lodging</string>
+    <string name="diario_pl_v_bitacora_titulo">Route log</string>
+    <string name="diario_pl_v_recomendados">Recommended places</string>
+    <string name="diario_pl_v_momentos">Key moments</string>
+    <string name="diario_pl_v_maleta_titulo">My suitcase</string>
+    <string name="diario_pl_v_ropa">Clothes</string>
+    <string name="diario_pl_v_documentos">Documents</string>
+    <string name="diario_pl_v_aseo">Toiletries</string>
+    <string name="diario_pl_v_esenciales">Essentials</string>
+    <string name="diario_pl_v_tecnologia">Tech</string>
+    <string name="diario_pl_v_no_olvidar">Don\'t forget:</string>
+    <string name="diario_pl_v_gastos_titulo">Trip expenses</string>
+    <string name="diario_pl_v_presupuesto">Budget:</string>
+    <string name="diario_pl_v_transporte">Transport</string>
+    <string name="diario_pl_v_comida">Food</string>
+    <string name="diario_pl_v_estadia">Stay</string>
+    <string name="diario_pl_v_extras">Extras</string>
+    <string name="diario_pl_v_total">Total</string>
+    <string name="diario_pl_v_total_viaje">Total spent:</string>
+    <string name="diario_pl_v_sobro">Left over:</string>
+    <string name="diario_pl_v_me_llevo">What I take from this trip</string>
+    <string name="diario_pl_v_postal_de">Greetings from…</string>
+    <string name="diario_pl_v_para">To:</string>
+    <string name="diario_pl_v_poner_foto">Add a photo</string>
+    <string name="diario_pl_v_cambiar_foto">Change photo</string>
+    <string name="diario_pl_v_quitar_foto">Remove photo</string>
+    <string name="diario_pl_v_foto_titulo">Frame photo</string>
+    <string name="diario_pl_v_foto_desc">Keepsake photo</string>
+    <string name="diario_musica">Music</string>
+    <string name="diario_audio">Audio</string>
+    <string name="diario_audio_titulo">Voice note</string>
+    <string name="diario_audio_grabando">Recording</string>
+    <string name="diario_audio_en_pausa">Paused</string>
+    <string name="diario_audio_tope">Maximum reached: save it or retry</string>
+    <string name="diario_audio_error">Couldn\'t use the microphone. Close it in other apps and retry.</string>
+    <string name="diario_audio_maximo">Max %1$s</string>
+    <string name="diario_audio_pausar">Pause</string>
+    <string name="diario_audio_continuar">Resume</string>
+    <string name="diario_audio_reproducir">Play</string>
+    <string name="diario_audio_descartar">Discard</string>
+    <string name="diario_audio_guardar">Save</string>
+    <string name="diario_audio_reintentar">Retry</string>
+    <string name="diario_audio_descartar_titulo">Discard the recording?</string>
+    <string name="diario_audio_descartar_mensaje">What you recorded will be deleted.</string>
+    <string name="diario_audio_sin_permiso">To record voice notes, allow the microphone in your phone settings.</string>
+    <string name="diario_audio_limite">You can add up to %1$d voice notes per page.</string>
+    <string name="diario_audio_error_guardar">Couldn\'t save the voice note.</string>
+    <string name="diario_audio_no_reproduce">Couldn\'t play the voice note.</string>
+    <string name="diario_audio_tarjeta">Voice note, %1$s</string>
+    <string name="diario_mu_titulo_vacio">My song</string>
+    <string name="diario_mu_artista_vacio">Artist</string>
+    <string name="diario_mu_desc">Song: %1$s, by %2$s</string>
+    <string name="diario_mu_editar">Song</string>
+    <string name="diario_mu_cancion">Song</string>
+    <string name="diario_mu_artista">Artist</string>
+    <string name="diario_mu_nota">Note (optional)</string>
+    <string name="diario_mu_sonando">Use what\'s playing now</string>
+    <string name="diario_mu_sin_permiso">Music is playing, but Android only lets apps with notification access read its name. Type it in instead.</string>
+    <string name="diario_mu_nada_sonando">Nothing is playing right now.</string>
+    <string name="diario_mu_color">Cover color</string>
+    <string name="diario_mu_portada">Add cover</string>
+    <string name="diario_mu_cambiar_portada">Change cover</string>
+    <string name="diario_mu_quitar_portada">Remove cover</string>
+    <string name="diario_mu_portada_desc">Song cover</string>
+    <string name="diario_mu_atardecer">Sunset</string>
+    <string name="diario_mu_oceano">Ocean</string>
+    <string name="diario_mu_bosque">Forest</string>
+    <string name="diario_mu_lavanda">Lavender</string>
+    <string name="diario_mu_noche">Night</string>
+    <!-- Journaling: fondo Papel vinotinto con moño. -->
+    <string name="diario_fondo_papel_vino">Burgundy paper</string>
+    <string name="diario_fondo_mono">Bow</string>
+    <string name="diario_fondo_mono_tamano">Bow size</string>
+    <string name="ajustes_seccion_compartir">Share and rate</string>
+    <string name="ajustes_compartir_titulo">Share with friends</string>
+    <string name="ajustes_compartir_subtitulo">Recommend Just in Time to someone who could use it</string>
+    <string name="ajustes_puntuar_titulo">Rate the app</string>
+    <string name="ajustes_puntuar_subtitulo">Leave us your stars on Google Play</string>
+    <string name="ajustes_compartir_mensaje">I recommend Just in Time: it helps me remember my medicines and reminders, and it has a lovely journal. Get it here: %1$s</string>
+    <string name="ajustes_compartir_elegir">Share with…</string>
+    <string name="ajustes_compartir_error">No app available to share.</string>
+    <string name="ajustes_puntuar_error">Couldn\'t open Google Play.</string>
+</resources>

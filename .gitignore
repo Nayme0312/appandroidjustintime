@@ -1,0 +1,49 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Keystores de firma
+*.jks
+*.keystore
+
+# ── Agregado para el repositorio en GitHub ──
+# Compilación y cachés
+build/
+.gradle/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firma y credenciales (nunca al repositorio)
+keystore.properties
+*.p12
+*.pem
+.env
+.env.*
+
+# Configuración de Firebase (contiene la clave de API del proyecto)
+app/google-services.json
+
+# Supabase CLI: datos locales del proyecto vinculado
+supabase/.temp/
+supabase/**/.env
+
+# Bundles y APK generados
+*.aab
+*.apk
+
+# Copias de respaldo locales
+respaldo/

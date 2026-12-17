@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Carpetas que FileProvider puede compartir: los reportes del historial y la imagen de la
+     última nota rápida compartida desde Journaling y la foto de la cámara para una nota. -->
+<paths>
+    <cache-path name="reportes" path="reportes/" />
+    <cache-path name="notas" path="notas/" />
+    <!-- Foto tomada con la cámara para una nota (se copia al diario y se borra). -->
+    <cache-path name="camara" path="camara/" />
+</paths>

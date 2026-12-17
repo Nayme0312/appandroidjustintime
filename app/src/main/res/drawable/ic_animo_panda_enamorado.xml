@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Panda de Journaling (estado de ánimo). Generado; viewport 100x100. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path android:fillColor="#26262B" android:pathData="M10.5,26 A12.5,12.5 0 1,0 35.5,26 A12.5,12.5 0 1,0 10.5,26 Z" android:strokeColor="#9AA1AD" android:strokeWidth="1.5" />
+    <path android:fillColor="#26262B" android:pathData="M64.5,26 A12.5,12.5 0 1,0 89.5,26 A12.5,12.5 0 1,0 64.5,26 Z" android:strokeColor="#9AA1AD" android:strokeWidth="1.5" />
+    <path android:fillColor="#FFFFFF" android:pathData="M13,55 A37,33 0 1,0 87,55 A37,33 0 1,0 13,55 Z" android:strokeColor="#D5DAE1" android:strokeWidth="1.5" />
+    <group android:rotation="25" android:pivotX="35" android:pivotY="52">
+        <path android:fillColor="#26262B" android:pathData="M25.5,52 A9.5,12.5 0 1,0 44.5,52 A9.5,12.5 0 1,0 25.5,52 Z" />
+    </group>
+    <group android:rotation="-25" android:pivotX="65" android:pivotY="52">
+        <path android:fillColor="#26262B" android:pathData="M55.5,52 A9.5,12.5 0 1,0 74.5,52 A9.5,12.5 0 1,0 55.5,52 Z" />
+    </group>
+    <path android:pathData="M35,58.25 C25.549999999999997,51.95 29.75,44.6 35,49.325 C40.25,44.6 44.45,51.95 35,58.25 Z" android:fillColor="#FF4F7B" />
+    <path android:pathData="M65,58.25 C55.55,51.95 59.75,44.6 65,49.325 C70.25,44.6 74.45,51.95 65,58.25 Z" android:fillColor="#FF4F7B" />
+    <path android:fillColor="#F58AA6" android:pathData="M19,66 A5,5 0 1,0 29,66 A5,5 0 1,0 19,66 Z" />
+    <path android:fillColor="#F58AA6" android:pathData="M71,66 A5,5 0 1,0 81,66 A5,5 0 1,0 71,66 Z" />
+    <path android:pathData="M45,63 Q50,60.5 55,63 Q53.5,67.5 50,67.5 Q46.5,67.5 45,63 Z" android:fillColor="#26262B" />
+    <path android:pathData="M43,70.5 Q50,77.5 57,70.5" android:strokeColor="#26262B" android:strokeWidth="2.4" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M88,19.0 C79.0,13.0 83.0,6.0 88,10.5 C93.0,6.0 97.0,13.0 88,19.0 Z" android:fillColor="#FF7096" />
+    <path android:pathData="M80,9.0 C74.6,5.4 77.0,1.2000000000000002 80,3.9 C83.0,1.2000000000000002 85.4,5.4 80,9.0 Z" android:fillColor="#FF9BB3" />
+</vector>

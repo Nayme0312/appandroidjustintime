@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Alarmas de las tomas -->
+    <!-- Android 13+: permiso para mostrar notificaciones (se pide en la app). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Android 12+: alarmas a la hora exacta (en 13+ el usuario lo activa en Ajustes). -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <!-- Volver a programar las alarmas después de reiniciar el celular. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Mostrar la alarma sobre la pantalla de bloqueo. -->
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+    <!-- Mantener el procesador despierto mientras habla la voz con la pantalla apagada (Doze),
+         y encender la pantalla si Android bloqueó la alarma a pantalla completa. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- Android 14+: el plan B que enciende la pantalla (wake lock con ACQUIRE_CAUSES_WAKEUP)
+         necesita este permiso en las apps con targetSdk nuevo; sin él Android lo ignora en
+         silencio. En versiones anteriores no hace nada. -->
+    <uses-permission android:name="android.permission.TURN_SCREEN_ON" />
+    <!-- Asistente de voz: servicio corto en primer plano mientras lee el recordatorio. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- Apagar la alarma con la voz ("ya me la tomé"). Solo se usa con la alarma en pantalla. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Saber si hay internet antes de verificar la suscripción con Google Play
+         (sin conexión se permite el acceso hasta 30 días desde la última verificación). -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Asistente de voz: interpretar la frase en el servidor (Supabase). Sin internet se usa
+         el intérprete local. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Firebase Analytics agrega el ID de publicidad y los permisos de Privacy Sandbox. La app
+         es de pago, sin anuncios: no los usa y se quitan del manifiesto final. -->
+    <uses-permission
+        android:name="com.google.android.gms.permission.AD_ID"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.ACCESS_ADSERVICES_AD_ID"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"
+        tools:node="remove" />
+
+    <!-- Android 11+: necesario para encontrar el servicio de reconocimiento de voz. -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".AppUnsuspiro"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Unsuspiro">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Unsuspiro"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Alarma a pantalla completa, visible aunque el celular esté bloqueado. -->
+        <activity
+            android:name=".AlarmaActivity"
+            android:directBootAware="true"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:showWhenLocked="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Unsuspiro"
+            android:turnScreenOn="true"
+            tools:targetApi="27" />
+
+        <!-- Aviso de cita médica / vacuna: sin tono de alarma, la voz lo repite hasta que
+             se confirme con el botón o diciendo "ok", "gracias", "entiendo"… -->
+        <activity
+            android:name=".CitaActivity"
+            android:directBootAware="true"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:showWhenLocked="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Unsuspiro"
+            android:turnScreenOn="true"
+            tools:targetApi="27" />
+
+        <!-- Recordatorio nocturno con la pantalla apagada o bloqueada: la enciende unos segundos.
+             configChanges: girar el celular no reinicia el aviso ni su cierre automático. -->
+        <activity
+            android:name=".AvisoNocturnoActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden"
+            android:directBootAware="true"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:showWhenLocked="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Unsuspiro"
+            android:turnScreenOn="true"
+            tools:targetApi="27" />
+
+        <!-- Recordatorios de citas: la hora del aviso y el botón "Entendido". Solo la app le envía intents. -->
+        <receiver
+            android:name=".CitaReceiver"
+            android:directBootAware="true"
+            android:exported="false" />
+
+        <!-- Lee el recordatorio en voz alta (TextToSpeech) aunque la app esté cerrada. -->
+        <service
+            android:name=".AsistenteVoz"
+            android:directBootAware="true"
+            android:exported="false"
+            android:foregroundServiceType="shortService" />
+
+        <!-- Recibe las alarmas y el botón "YA LA TOMÉ". Solo la app puede enviarle intents. -->
+        <receiver
+            android:name=".AlarmaReceiver"
+            android:directBootAware="true"
+            android:exported="false" />
+
+        <!-- Reloj parlante (Ajustes): dice la hora en punto dentro del rango elegido. -->
+        <receiver
+            android:name=".RelojParlanteReceiver"
+            android:directBootAware="true"
+            android:exported="false" />
+
+        <!-- Recordatorio nocturno (Ajustes): "Programa tus actividades para mañana". -->
+        <receiver
+            android:name=".AvisoNocturnoReceiver"
+            android:directBootAware="true"
+            android:exported="false" />
+
+        <!-- Reprograma las alarmas tras reinicio, actualización, cambio de hora o de permiso. -->
+        <receiver
+            android:name=".ReprogramarAlarmasReceiver"
+            android:directBootAware="true"
+            android:exported="true">
+            <intent-filter>
+                <!-- Encendido, antes del primer desbloqueo (Direct Boot). -->
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <!-- Primer desbloqueo tras encender. -->
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Firebase Analytics: "true" en release; en debug "false" salvo -PanalyticsDebug=true
+             (manifestPlaceholders en app/build.gradle.kts). Crashlytics no depende de esto. -->
+        <meta-data
+            android:name="firebase_analytics_collection_enabled"
+            android:value="${analyticsActivo}" />
+
+        <!-- Se quita el arranque automático de Firebase. Firebase se inicia a mano en
+             AppUnsuspiro (RegistroFallos): con protección de errores y nunca antes del primer
+             desbloqueo (Direct Boot), así Crashlytics también registra los fallos de alarmas
+             y voz sin poner en riesgo su funcionamiento. Remote Config solo se consulta con la
+             app abierta (VersionObligatoria). -->
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:authorities="${applicationId}.firebaseinitprovider"
+            tools:node="remove" />
+
+        <!-- Comparte el reporte del historial (WhatsApp, correo, Descargas) sin exponer archivos. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

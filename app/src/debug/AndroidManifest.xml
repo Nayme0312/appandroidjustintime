@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Solo APK debug: se combina con el manifiesto principal y no existe en release. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Prueba de Crashlytics por adb. El permiso DUMP solo lo tiene el shell de adb:
+             ninguna otra app puede dispararlo. -->
+        <receiver
+            android:name=".PruebaCrashlyticsReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="com.example.unsuspiro.PRUEBA_CRASHLYTICS" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

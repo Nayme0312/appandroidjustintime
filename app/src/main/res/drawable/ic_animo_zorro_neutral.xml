@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Zorro de Journaling (estado de ánimo). Generado; viewport 100x100. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path android:pathData="M17,44 L21,7 L47,27 Z" android:fillColor="#E9772E" android:strokeColor="#C9601F" android:strokeWidth="1.5" android:strokeLineJoin="round" />
+    <path android:pathData="M83,44 L79,7 L53,27 Z" android:fillColor="#E9772E" android:strokeColor="#C9601F" android:strokeWidth="1.5" android:strokeLineJoin="round" />
+    <path android:pathData="M23,36 L24.5,16 L39,28 Z" android:fillColor="#FFE7D1" />
+    <path android:pathData="M77,36 L75.5,16 L61,28 Z" android:fillColor="#FFE7D1" />
+    <path android:pathData="M21,7 L23,18 L29,13 Z" android:fillColor="#3A2A22" />
+    <path android:pathData="M79,7 L77,18 L71,13 Z" android:fillColor="#3A2A22" />
+    <path android:pathData="M13,42 Q13,23 32,22 L68,22 Q87,23 87,42 Q87,64 50,88 Q13,64 13,42 Z" android:fillColor="#F28A3C" android:strokeColor="#D9702A" android:strokeWidth="1.5" android:strokeLineJoin="round" />
+    <path android:pathData="M16,52 Q34,52 50,64 Q66,52 84,52 Q80,70 50,88 Q20,70 16,52 Z" android:fillColor="#FFF4E8" />
+    <path android:fillColor="#26262B" android:pathData="M31.5,44 A3.5,3.8 0 1,0 38.5,44 A3.5,3.8 0 1,0 31.5,44 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M35.0,42.7 A1.2,1.2 0 1,0 37.400000000000006,42.7 A1.2,1.2 0 1,0 35.0,42.7 Z" />
+    <path android:fillColor="#26262B" android:pathData="M61.5,44 A3.5,3.8 0 1,0 68.5,44 A3.5,3.8 0 1,0 61.5,44 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M65.0,42.7 A1.2,1.2 0 1,0 67.4,42.7 A1.2,1.2 0 1,0 65.0,42.7 Z" />
+    <path android:pathData="M45.5,61 Q50,58.5 54.5,61 Q53,66 50,66 Q47,66 45.5,61 Z" android:fillColor="#26262B" />
+    <path android:pathData="M44,72 L56,72" android:strokeColor="#26262B" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,41 @@
+# Reglas R8 de Un Suspiro (build release).
+# R8 ya conserva lo declarado en el AndroidManifest (Activities, Service, Receivers) y las
+# librerías (Billing, Google Sign-In, Lifecycle, Compose) traen sus propias reglas.
+# La app no usa Room: los datos van en DataStore como JSON con claves fijas en el código.
+
+# ── ViewModels ──
+# SesionViewModel se crea por reflexión (by viewModels()) con el constructor (Application).
+-keep class * extends androidx.lifecycle.ViewModel {
+    <init>(...);
+}
+-keep class com.example.unsuspiro.SesionViewModel { *; }
+
+# ── Asistente de voz ──
+# Servicio de voz, dictado y escucha: usan callbacks del sistema (TextToSpeech,
+# SpeechRecognizer) y se inician por Intent; se conservan completos.
+-keep class com.example.unsuspiro.AsistenteVoz { *; }
+-keep class com.example.unsuspiro.VozRapida { *; }
+-keep class com.example.unsuspiro.DictadoVoz { *; }
+-keep class com.example.unsuspiro.EscuchaVoz { *; }
+-keep class com.example.unsuspiro.SonidoAlarma { *; }
+-keep class com.example.unsuspiro.ComandoVoz { *; }
+-keep class com.example.unsuspiro.ComandoEliminarVoz { *; }
+-keep class com.example.unsuspiro.ComandoExportarVoz { *; }
+-keep class com.example.unsuspiro.RespuestaVoz { *; }
+-keep class com.example.unsuspiro.MensajeVoz { *; }
+
+# ── Sin logs de depuración en producción ──
+# R8 elimina las llamadas a Log.v y Log.d (y el texto que arman). Log.w y Log.e se
+# conservan: solo se usan en fallos reales y ayudan a diagnosticar errores.
+-assumenosideeffects class android.util.Log {
+    public static int v(...);
+    public static int d(...);
+}
+
+# Números de línea en los reportes de errores de Play Console y Crashlytics (con el mapping.txt).
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
+
+# ── Crashlytics ──
+# Nombres reales de las excepciones propias en los reportes (guía de Firebase).
+-keep public class * extends java.lang.Exception
